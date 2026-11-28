@@ -348,27 +348,28 @@ Bunun yerine “%3” için kullanmak ister misiniz?</translation>
     <message>
         <source>OpenGL renderer: %1
 OpenGL version: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenGL işleyicisi: %1
+OpenGL sürümü: %2</translation>
     </message>
     <message>
         <source>MPC-QT can&apos;t play video because OpenGL isn&apos;t available.</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenGL kullanılamadığından MPC-QT videoyu oynatamıyor.</translation>
     </message>
     <message>
         <source>Windows on ARM devices need Microsoft&apos;s free OpenCL, OpenGL, and Vulkan Compatibility Pack for OpenGL. Install it from the Microsoft Store, then start MPC-QT again.</source>
-        <translation type="unfinished"></translation>
+        <translation>ARM tabanlı Windows, Microsoft’un ücretsiz OpenCL, OpenGL ve OpenGL için Vulkan Uyumluluk Paketi’ne ihtiyaç duyar. Bunu Microsoft Store’dan yükleyin, ardından MPC-QT’yi yeniden başlatın.</translation>
     </message>
     <message>
         <source>Open Microsoft Store</source>
-        <translation type="unfinished"></translation>
+        <translation>Microsoft Store&apos;u aç</translation>
     </message>
     <message>
         <source>Your graphics driver doesn&apos;t provide a usable version of OpenGL. Installing or updating the graphics driver usually fixes this.</source>
-        <translation type="unfinished"></translation>
+        <translation>Grafik sürücünüz, OpenGL&apos;in kullanılabilir bir sürümünü sağlamıyor. Grafik sürücüsünü yüklemek veya güncellemek genellikle bu sorunu çözer.</translation>
     </message>
     <message>
         <source>none</source>
-        <translation type="unfinished"></translation>
+        <translation>hiçbiri</translation>
     </message>
     <message>
         <source>Do not load file history, playlists, or favorites.</source>
@@ -2005,23 +2006,23 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>&amp;New Playlist</source>
-        <translation type="unfinished">&amp;Yeni Oynatma Listesi</translation>
+        <translation>&amp;Yeni Oynatma Listesi</translation>
     </message>
     <message>
         <source>C&amp;lose Playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Oynatma Listesini Kapat</translation>
     </message>
     <message>
         <source>Close Playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Oynatma Listesini Kapat</translation>
     </message>
     <message>
         <source>&amp;Duplicate Playlist</source>
-        <translation type="unfinished">Oyn&amp;atma Listesini Çoğalt</translation>
+        <translation>&amp;Oynatma Listesini Çoğalt</translation>
     </message>
     <message>
         <source>Res&amp;tore Playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Oynatma Listesini Geri Yükle</translation>
     </message>
 </context>
 <context>
@@ -2175,7 +2176,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     <name>MpvGlWidget</name>
     <message>
         <source>unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>bilinmeyen</translation>
     </message>
 </context>
 <context>
@@ -2435,7 +2436,7 @@ Değiştirmek istiyor musunuz?</translation>
     </message>
     <message>
         <source>Copy Name</source>
-        <translation type="unfinished"></translation>
+        <translation>İsmi Kopyala</translation>
     </message>
     <message>
         <source>Open Containing Folder</source>
@@ -2459,11 +2460,11 @@ Değiştirmek istiyor musunuz?</translation>
     </message>
     <message>
         <source>Copy Location</source>
-        <translation type="unfinished"></translation>
+        <translation>Konumu Kopyala</translation>
     </message>
     <message>
         <source>&amp;Restore Playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Oynatma Listesini Geri Yükle</translation>
     </message>
     <message>
         <source>&amp;Rename Playlist</source>
@@ -2515,7 +2516,7 @@ Değiştirmek istiyor musunuz?</translation>
     </message>
     <message>
         <source>Duplicate Playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Oynatma Listesini Çoğalt</translation>
     </message>
 </context>
 <context>
@@ -5052,11 +5053,11 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Hold-to-speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Hızlandırmak için basılı tut</translation>
     </message>
     <message>
         <source>x</source>
-        <translation type="unfinished"></translation>
+        <translation>x</translation>
     </message>
 </context>
 <context>
