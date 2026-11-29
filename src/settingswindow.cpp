@@ -760,14 +760,16 @@ void SettingsWindow::sendSignals()
     emit highContrastWidgets(WIDGET_LOOKUP(ui->interfaceWidgetHighContast).toBool());
     bool useCustomColors = WIDGET_LOOKUP(ui->interfaceWidgetCustom).toBool();
     bool useDarkColors = WIDGET_LOOKUP(ui->interfaceWidgetDark).toBool();
-    // REMOVEME: Apply a dark palette manually because Qt doesn't propagate it
+    // REMOVEME: Apply a dark palette manually if Qt doesn't propagate the system dark color scheme
+    static bool paletteIsDark = palette().color(QPalette::WindowText).lightness() >
+                                palette().color(QPalette::Window).lightness();
     bool darkColorScheme = false;
 #if QT_VERSION >= QT_VERSION_CHECK(6,5,0)
     darkColorScheme = QGuiApplication::styleHints()->colorScheme() == Qt::ColorScheme::Dark;
 #endif
     if (useCustomColors)
         emit applicationPalette(paletteEditor->variantToPalette(WIDGET_LOOKUP(paletteEditor)));
-    else if (useDarkColors || darkColorScheme)
+    else if (useDarkColors || (darkColorScheme && !paletteIsDark))
         emit applicationPalette(paletteEditor->darkPalette());
     else
         emit applicationPalette(paletteEditor->systemPalette());
