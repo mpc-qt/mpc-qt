@@ -459,6 +459,10 @@ OpenGL version: %2</source>
         <source>Log files (*.log)</source>
         <translation>Berkas log (*.log)</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished">Tutup</translation>
+    </message>
 </context>
 <context>
     <name>Logger</name>

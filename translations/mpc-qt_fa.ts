@@ -467,6 +467,10 @@ OpenGL version: %2</source>
         <source>Log files (*.log)</source>
         <translation>پرونده‌های ثبت رویداد (*.log)</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished">بستن</translation>
+    </message>
 </context>
 <context>
     <name>Logger</name>

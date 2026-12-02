@@ -460,6 +460,10 @@ OpenGL sürümü: %2</translation>
         <source>Log files (*.log)</source>
         <translation>Günlük dosyaları (*.log)</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished">Kapat</translation>
+    </message>
 </context>
 <context>
     <name>Logger</name>

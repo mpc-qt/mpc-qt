@@ -466,6 +466,10 @@ OpenGL version: %2</source>
         <source>Log files (*.log)</source>
         <translation>紀錄檔 (*.log)</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished">關閉</translation>
+    </message>
 </context>
 <context>
     <name>Logger</name>

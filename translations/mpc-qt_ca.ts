@@ -455,6 +455,10 @@ OpenGL version: %2</source>
         <source>Log files (*.log)</source>
         <translation>Fitxers de registre (*.log)</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished">Tancar</translation>
+    </message>
 </context>
 <context>
     <name>Logger</name>

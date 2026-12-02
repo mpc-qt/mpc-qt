@@ -467,6 +467,10 @@ OpenGL version: %2</source>
         <source>Log files (*.log)</source>
         <translation>Loggfiler (*.log)</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished">Stäng</translation>
+    </message>
 </context>
 <context>
     <name>Logger</name>
