@@ -993,6 +993,9 @@ void PlaylistWindow::playlist_removeAllRequested()
         return;
 
     auto collection = PlaylistCollection::getSingleton();
+    if (collection->getPlaylist(qdp->uuid())->isEmpty())
+        return;
+
     backupPlaylist(*qdp, collection);
     emit closingPlaylist(qdp->uuid());
 
@@ -1226,17 +1229,16 @@ void PlaylistWindow::on_tabWidget_tabCloseRequested(int index)
     if (!qdp)
         return;
 
+    if (qdp->uuid().isNull()) {
+        playlist_removeAllRequested();
+        return;
+    }
     auto collection = PlaylistCollection::getSingleton();
     backupPlaylist(*qdp, collection);
     emit closingPlaylist(qdp->uuid());
-
-    if (qdp->uuid().isNull()) {
-        qdp->removeAll();
-    } else {
-        collection->removePlaylist(qdp->uuid());
-        widgets.remove(qdp->uuid());
-        ui->tabWidget->removeTab(index);
-    }
+    collection->removePlaylist(qdp->uuid());
+    widgets.remove(qdp->uuid());
+    ui->tabWidget->removeTab(index);
     if (current == index)
         updateCurrentPlaylist();
 }
@@ -1264,7 +1266,9 @@ void PlaylistWindow::on_tabWidget_customContextMenuRequested(const QPoint &pos)
     m->addAction(tr("&New Playlist"), this, &PlaylistWindow::newTab);
     m->addAction(tr("&Duplicate Playlist"), this, &PlaylistWindow::duplicateTab);
     m->addSeparator();
-    m->addAction(tr("&Remove Playlist"), this, &PlaylistWindow::closeTab);
+    QAction *removeTab = m->addAction(tr("&Remove Playlist"), this, &PlaylistWindow::closeTab);
+    if (isQuickPlaylist)
+        removeTab->setEnabled(false);
     m->addAction(tr("&Clear Playlist"), this, &PlaylistWindow::playlist_removeAllRequested);
     m->addAction(tr("&Restore Playlist"), this, &PlaylistWindow::playlist_restoreRequested);
     m->addSeparator();
