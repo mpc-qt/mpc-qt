@@ -1266,7 +1266,9 @@ void PlaylistWindow::on_tabWidget_customContextMenuRequested(const QPoint &pos)
     m->addAction(tr("&New Playlist"), this, &PlaylistWindow::newTab);
     m->addAction(tr("&Duplicate Playlist"), this, &PlaylistWindow::duplicateTab);
     m->addSeparator();
-    m->addAction(tr("&Remove Playlist"), this, &PlaylistWindow::closeTab);
+    QAction *removeTab = m->addAction(tr("&Remove Playlist"), this, &PlaylistWindow::closeTab);
+    if (isQuickPlaylist)
+        removeTab->setEnabled(false);
     m->addAction(tr("&Clear Playlist"), this, &PlaylistWindow::playlist_removeAllRequested);
     m->addAction(tr("&Restore Playlist"), this, &PlaylistWindow::playlist_restoreRequested);
     m->addSeparator();
