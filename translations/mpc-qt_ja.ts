@@ -468,6 +468,10 @@ OpenGL バージョン : %2</translation>
         <source>Log files (*.log)</source>
         <translation>ログファイル (*.log)</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished">閉じる</translation>
+    </message>
 </context>
 <context>
     <name>Logger</name>

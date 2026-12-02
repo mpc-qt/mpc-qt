@@ -468,6 +468,10 @@ Version d&apos;OpenGL&#xa0;: %2</translation>
         <source>Log files (*.log)</source>
         <translation>Fichiers journaux (*.log)</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished">Fermer</translation>
+    </message>
 </context>
 <context>
     <name>Logger</name>

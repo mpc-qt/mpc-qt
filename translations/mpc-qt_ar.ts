@@ -451,6 +451,10 @@ OpenGL version: %2</source>
         <source>Log files (*.log)</source>
         <translation>ملفات السجل (*.log)</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished">إغلاق</translation>
+    </message>
 </context>
 <context>
     <name>Logger</name>

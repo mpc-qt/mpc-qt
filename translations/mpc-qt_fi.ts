@@ -443,6 +443,10 @@ OpenGL version: %2</source>
         <source>Log files (*.log)</source>
         <translation>Lokitiedostot (*.log)</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished">Sulje</translation>
+    </message>
 </context>
 <context>
     <name>Logger</name>

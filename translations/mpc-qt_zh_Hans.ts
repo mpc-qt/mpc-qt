@@ -468,6 +468,10 @@ OpenGL 版本：%2</translation>
         <source>Log files (*.log)</source>
         <translation>日志文件 (*.log)</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished">关闭</translation>
+    </message>
 </context>
 <context>
     <name>Logger</name>
