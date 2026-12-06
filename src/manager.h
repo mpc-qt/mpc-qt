@@ -233,6 +233,7 @@ private slots:
     void mpvw_eofReachedChanged(QString eof);
     void mpvw_mediaTitleChanged(QString title);
     void mpvw_chaptersChanged(QVariantList chapters);
+    void mpvw_selectedAudioTrackChanged(QString aid);
     void mpvw_tracksChanged(QVariantList tracks);
     void mpvw_videoSizeChanged(QSize size);
     void mpvw_fpsChanged(double fps);
@@ -271,6 +272,7 @@ private:
     PlaybackState playbackState_ = StoppedState;
     bool isPlaybackPaused = false;
 
+    bool isAudioEnabled = false;
     QList<Track> videoList;
     QList<Track> audioList;
     QList<Track> subtitleList;
