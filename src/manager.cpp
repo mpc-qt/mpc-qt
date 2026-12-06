@@ -139,6 +139,8 @@ void PlaybackManager::setMpvObject(MpvObject *mpvObject, bool makeConnections)
                 this, &PlaybackManager::mpvw_chaptersChanged);
         connect(mpvObject, &MpvObject::tracksChanged,
                 this, &PlaybackManager::mpvw_tracksChanged);
+        connect(mpvObject, &MpvObject::selectedAudioTrackChanged,
+                this, &PlaybackManager::mpvw_selectedAudioTrackChanged);
         connect(mpvObject, &MpvObject::videoSizeChanged,
                 this, &PlaybackManager::mpvw_videoSizeChanged);
         connect(mpvObject, &MpvObject::fpsChanged,
@@ -1178,6 +1180,12 @@ void PlaybackManager::mpvw_chaptersChanged(QVariantList chapters)
     updateChapters();
 }
 
+void PlaybackManager::mpvw_selectedAudioTrackChanged(QString aid)
+{
+    Logger::log(logModule, "mpvw_selectedAudioTrackChanged aid: " + aid);
+    isAudioEnabled = aid == "no";
+}
+
 void PlaybackManager::mpvw_tracksChanged(QVariantList tracks)
 {
     Logger::log(logModule, "mpvw_tracksChanged");
@@ -1216,7 +1224,8 @@ void PlaybackManager::mpvw_tracksChanged(QVariantList tracks)
     emit audioTracksAvailable(audioList);
     emit subtitleTracksAvailable(subtitleList);
 
-    selectDesiredTracks();
+    if (isAudioEnabled)
+        selectDesiredTracks();
 
     emit hasNoVideo(videoList.empty());
     emit hasNoAudio(audioList.empty());
