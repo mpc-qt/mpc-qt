@@ -648,7 +648,7 @@ void MpvObject::setAudioTrack(int64_t id)
 
 void MpvObject::setSubtitleTrack(int64_t id)
 {
-    setMpvPropertyVariant("sid", qlonglong(id));
+    setMpvPropertyVariant("sid", id == 0 ? "no" : QString::number(qlonglong(id)));
     emit subtitleTrackSet(id);
 }
 
