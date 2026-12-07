@@ -21,6 +21,7 @@ struct Chapter {
 
 class QLayout;
 class QMainWindow;
+class QOpenGLFunctions;
 class QThread;
 class QTimer;
 class MpvWidgetInterface;
@@ -299,6 +300,7 @@ private:
     static constexpr char logModule[] = "glwidget";
     mpv_render_context *render = nullptr;
     LogoDrawer *logo = nullptr;
+    QOpenGLFunctions *glFunctions = nullptr;
     bool drawLogo = false;
     int glWidth = 0;
     int glHeight = 0;
