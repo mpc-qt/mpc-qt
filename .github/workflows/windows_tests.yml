@@ -30,6 +30,7 @@ jobs:
         update: true
         install: >-
           coreutils
+          ${{ inputs.arch == 'arm64' && 'mingw-w64-clang-aarch64-mesa' || 'mingw-w64-ucrt-x86_64-mesa' }}
 
     - name: Get mpc-qt dir
       run: |
@@ -40,40 +41,10 @@ jobs:
     - name: Set CONFIGDIR environment variable
       run: echo "CONFIGDIR=$(cygpath -u $USERPROFILE)/AppData/Roaming/mpc-qt/mpc-qt" >> $GITHUB_ENV
 
-    - name: Cache dep
-      if: inputs.arch != 'arm64'
-      id: cache
-      uses: actions/cache@v5.0.4
-      with:
-        path: |
-          ${{ env.EXEDIR }}x64\opengl32.dll
-          ${{ env.EXEDIR }}x64\libglapi.dll
-        key: ${{ runner.os }}-gldlls
-
-    # The mingw mesa package doesn't include libglapi.dll, so we need to download a build
-    - name: Download Mesa DLLs
-      if: inputs.arch != 'arm64' && steps.cache.outputs.cache-hit != 'true'
-      shell: cmd
+    # Use the mingw mesa with its llvmpipe driver. Mesa's default driver on Windows is d3d12,
+    # which doesn't work with mpc-qt
+    - name: Configure Mesa
       run: |
-        curl.exe -L --output mesa.7z --url https://github.com/pal1000/mesa-dist-win/releases/download/20.3.2/mesa3d-20.3.2-release-msvc.7z
-        7z x mesa.7z
-      working-directory: ${{ env.EXEDIR }}
-
-    - name: Configure Mesa DLLs
-      if: inputs.arch != 'arm64'
-      shell: cmd
-      run: |
-        mklink opengl32.dll "x64\opengl32.dll"
-        mklink libglapi.dll "x64\libglapi.dll"
-      working-directory: ${{ env.EXEDIR }}
-
-    # There's no ARM64 build of the Mesa release used above, so use the mingw
-    # one with its llvmpipe driver. Mesa's default driver on Windows is d3d12,
-    # which didn't work with mpc-qt on the ARM64 runner.
-    - name: Install Mesa (ARM64)
-      if: inputs.arch == 'arm64'
-      run: |
-        pacman -S --noconfirm --needed mingw-w64-clang-aarch64-mesa
         for dll in opengl32.dll libgallium_wgl.dll; do
           cp "$MINGW_PREFIX/bin/$dll" "$EXEDIR"
           ldd "$MINGW_PREFIX/bin/$dll" | awk '/=>/ {print $3}' | while read -r dep; do
