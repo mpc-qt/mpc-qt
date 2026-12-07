@@ -15,6 +15,7 @@ jobs:
       uses: actions/download-artifact@v8.0.1
       with:
         path: mpc-qt
+        pattern: mpc-qt-macos-*
         merge-multiple: true
     - name: Unzip the app
       run: ditto -x -k mpc-qt/mpc-qt-macos-arm64.zip mpc-qt

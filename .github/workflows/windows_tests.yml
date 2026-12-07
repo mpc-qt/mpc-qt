@@ -21,6 +21,8 @@ jobs:
       uses: actions/checkout@v6.0.2
     - name: Download mpc-qt build
       uses: actions/download-artifact@v8.0.1
+      with:
+        pattern: mpc-qt-win-${{ inputs.arch }}*
     - name: Install packages
       uses: msys2/setup-msys2@v2
       with:
