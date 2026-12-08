@@ -143,6 +143,7 @@ signals:
     void metaDataChanged(QVariantMap metadata);
     void chapterTitleChanged(QString title);
     void chaptersChanged(QVariantList chapters);
+    void selectedAudioTrackChanged(QString aid);
     void tracksChanged(QVariantList tracks);
     void videoSizeChanged(QSize size);
     void fpsChanged(double fps);
