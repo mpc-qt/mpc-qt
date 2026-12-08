@@ -4893,7 +4893,7 @@ media file played</source>
     </message>
     <message>
         <source>Icons have to use the same names as in the &lt;a href=&quot;https://github.com/mpc-qt/mpc-qt/tree/master/res/images/theme/black&quot;&gt;repository&lt;/a&gt;.</source>
-        <translation>Значки должны иметь те же имена, что и в &lt;a href=&quot;https://github.com/mpc-qt/mpc-qt/tree/master/res/images/theme/black&quot;&gt;repository&lt;/a&gt;.</translation>
+        <translation>Значки должны иметь те же имена, что и в &lt;a href=&quot;https://github.com/mpc-qt/mpc-qt/tree/master/res/images/theme/black&quot;&gt;репозитории&lt;/a&gt;.</translation>
     </message>
     <message>
         <source>Use English for the interface</source>
