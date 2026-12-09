@@ -642,7 +642,7 @@ void MpvObject::setLoopPoints(double first, double end)
 void MpvObject::setAudioTrack(int64_t id)
 {
     if (id == -1)
-        setMpvPropertyVariant("aid", 1);
+        setMpvPropertyVariant("aid", "auto");
     else
         setMpvPropertyVariant("aid", qlonglong(id));
     emit audioTrackSet(id);
@@ -657,7 +657,7 @@ void MpvObject::setSubtitleTrack(int64_t id)
 void MpvObject::setVideoTrack(int64_t id)
 {
     if (id == -1)
-        setMpvPropertyVariant("vid", 1);
+        setMpvPropertyVariant("vid", "auto");
     else
         setMpvPropertyVariant("vid", qlonglong(id));
     emit videoTrackSet(id);
