@@ -863,7 +863,8 @@ void PlaybackManager::selectDesiredTracks()
         subsId = 1;
     // Set detected tracks
     setVideoTrack(videoId, false);
-    setAudioTrack(audioId, false);
+    if (isAudioEnabled)
+        setAudioTrack(audioId, false);
     setSubtitleTrack(subsId, false);
 }
 
@@ -1183,7 +1184,7 @@ void PlaybackManager::mpvw_chaptersChanged(QVariantList chapters)
 void PlaybackManager::mpvw_selectedAudioTrackChanged(QString aid)
 {
     Logger::log(logModule, "mpvw_selectedAudioTrackChanged aid: " + aid);
-    isAudioEnabled = aid == "no";
+    isAudioEnabled = aid != "no";
 }
 
 void PlaybackManager::mpvw_tracksChanged(QVariantList tracks)
@@ -1224,8 +1225,7 @@ void PlaybackManager::mpvw_tracksChanged(QVariantList tracks)
     emit audioTracksAvailable(audioList);
     emit subtitleTracksAvailable(subtitleList);
 
-    if (isAudioEnabled)
-        selectDesiredTracks();
+    selectDesiredTracks();
 
     emit hasNoVideo(videoList.empty());
     emit hasNoAudio(audioList.empty());
