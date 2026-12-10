@@ -1181,6 +1181,8 @@ void MpvGlWidget::initializeGL()
         Logger::log(logModule, "unknown display mode (eglfs et al)");
     }
 
+    glFunctions = context()->functions();
+
     render = ctrl->createRenderContext(params);
     mpv_render_context_set_update_callback(render, MpvGlWidget::render_update, this);
 }
@@ -1202,6 +1204,9 @@ void MpvGlWidget::paintGL()
         { MPV_RENDER_PARAM_FLIP_Y, &yes },
         { MPV_RENDER_PARAM_INVALID, nullptr }
     };
+    // Clear stale OpenGL error before mpv render pass
+    if (glFunctions)
+        glFunctions->glGetError();
     mpv_render_context_render(render, params);
 }
 
