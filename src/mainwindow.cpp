@@ -1076,10 +1076,10 @@ void MainWindow::connectButtonsToActions()
     connect(ui->loopB, &QPushButton::clicked,
             ui->actionPlayLoopEnd, &QAction::triggered);
 
-    connect(ui->subs, &QPushButton::toggled, this,
+    connect(ui->subs, &QPushButton::clicked, this,
             [this](bool checked) { on_actionPlaySubtitlesEnabled_triggered(!checked); });
-    connect(ui->mute, &QPushButton::toggled,
-            ui->actionPlayVolumeMute, &QAction::toggled);
+    connect(ui->mute, &QPushButton::clicked,
+            ui->actionPlayVolumeMute, &QAction::triggered);
 }
 
 void MainWindow::connectPlaylistWindowToActions() const
@@ -3613,7 +3613,7 @@ void MainWindow::on_actionPlayVolumeDown_triggered()
     volumeSlider_->setValue(newvol);
 }
 
-void MainWindow::on_actionPlayVolumeMute_toggled(bool checked)
+void MainWindow::on_actionPlayVolumeMute_triggered(bool checked)
 {
     setVolumeMuteState(checked, false);
 }
