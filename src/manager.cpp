@@ -566,26 +566,26 @@ void PlaybackManager::setAudioTrackPreference(QString langs)
 
 void PlaybackManager::setAudioTrack(int64_t id, bool userSelected)
 {
-    audioTrackSelected = id;
+    activeAudioTrack = id;
     if (userSelected)
-        audioTrackIsUserSelected = true;
+        userSelectedAudioTrack = activeAudioTrack;
     mpvObject_->setAudioTrack(id);
 }
 
 void PlaybackManager::setSubtitleTrack(int64_t id, bool userSelected)
 {
-    subtitleTrackSelected = id;
+    activeSubtitlesTrack = id;
     if (userSelected)
-        subtitleTrackIsUserSelected = true;
+        userSelectedSubtitlesTrack = activeSubtitlesTrack;
     subtitleTrackActive = id;
     updateSubtitleTrack();
 }
 
 void PlaybackManager::setVideoTrack(int64_t id, bool userSelected)
 {
-    videoTrackSelected = id;
+    activeVideoTrack = id;
     if (userSelected)
-        videoTrackIsUserSelected = true;
+        userSelectedVideoTrack = activeVideoTrack;
     mpvObject_->setVideoTrack(id);
 }
 
@@ -593,7 +593,7 @@ void PlaybackManager::selectNextAudioTrack()
 {
     if (audioList.isEmpty())
         return;
-    int64_t nextAudioTrack = audioTrackSelected + 1;
+    int64_t nextAudioTrack = activeAudioTrack + 1;
     if (nextAudioTrack > audioList.count() || nextAudioTrack < 1)
         nextAudioTrack = 1;
     setAudioTrack(nextAudioTrack, true);
@@ -604,7 +604,7 @@ void PlaybackManager::selectPrevAudioTrack()
 {
     if (audioList.isEmpty())
         return;
-    int64_t previousAudioTrack = audioTrackSelected - 1;
+    int64_t previousAudioTrack = activeAudioTrack - 1;
     if (previousAudioTrack < 1)
         previousAudioTrack = audioList.count();
     setAudioTrack(previousAudioTrack, true);
@@ -623,7 +623,7 @@ void PlaybackManager::selectNextSubtitle()
 {
     if (subtitleList.isEmpty())
         return;
-    int64_t nextSubs = subtitleTrackSelected + 1;
+    int64_t nextSubs = activeSubtitlesTrack + 1;
     if (nextSubs >= subtitleList.count())
         nextSubs = 0;
     setSubtitleTrack(nextSubs, true);
@@ -637,7 +637,7 @@ void PlaybackManager::selectPrevSubtitle()
 {
     if (subtitleList.isEmpty())
         return;
-    int64_t previousSubs = subtitleTrackSelected - 1;
+    int64_t previousSubs = activeSubtitlesTrack - 1;
     if (previousSubs < 0)
         previousSubs = subtitleList.count() - 1;
     setSubtitleTrack(previousSubs, true);
@@ -727,12 +727,15 @@ void PlaybackManager::setLoopFolder(bool yes)
 
 void PlaybackManager::sendCurrentTrackInfo()
 {
+    bool isVideoTrackUserSelected = activeVideoTrack == userSelectedVideoTrack;
+    bool isAudioTrackUserSelected = activeAudioTrack == userSelectedAudioTrack;
+    bool isSubtitlesTrackUserSelected = activeSubtitlesTrack == userSelectedSubtitlesTrack;
     QUrl url(playlistWindow_->getUrlOf(nowPlayingList, nowPlayingItem));
     emit currentTrackInfo({url, nowPlayingList, nowPlayingItem,
                            nowPlayingTitle_, mpvLength, mpvTime,
-                           videoTrackIsUserSelected ? videoTrackSelected : -1,
-                           audioTrackIsUserSelected ? audioTrackSelected : -1,
-                           subtitleTrackIsUserSelected ? subtitleTrackSelected : -1});
+                           isVideoTrackUserSelected ? activeVideoTrack : -1,
+                           isAudioTrackUserSelected ? activeAudioTrack : -1,
+                           isSubtitlesTrackUserSelected ? activeSubtitlesTrack : -1});
 }
 
 void PlaybackManager::getCurrentTrackInfo(QUrl& url, QUuid& listUuid, QUuid& itemUuid, QString& title,
@@ -745,9 +748,12 @@ void PlaybackManager::getCurrentTrackInfo(QUrl& url, QUuid& listUuid, QUuid& ite
     title = nowPlayingTitle_;
     length = mpvLength;
     position = mpvTime;
-    videoTrack = videoTrackIsUserSelected ? videoTrackSelected : -1;
-    audioTrack = audioTrackIsUserSelected ? audioTrackSelected : -1;
-    subtitleTrack = subtitleTrackIsUserSelected ? subtitleTrackSelected : -1;
+    bool isVideoTrackUserSelected = activeVideoTrack == userSelectedVideoTrack;
+    bool isAudioTrackUserSelected = activeAudioTrack == userSelectedAudioTrack;
+    bool isSubtitlesTrackUserSelected = activeSubtitlesTrack == userSelectedSubtitlesTrack;
+    videoTrack = isVideoTrackUserSelected ? activeVideoTrack : -1;
+    audioTrack = isAudioTrackUserSelected ? activeAudioTrack : -1;
+    subtitleTrack = isSubtitlesTrackUserSelected ? activeSubtitlesTrack : -1;
     hasVideo = !videoList.isEmpty() && !videoListData[1].isImage;
 }
 
@@ -773,12 +779,12 @@ void PlaybackManager::startPlayWithUuid(QUrl what, QUuid playlistUuid,
     nowPlaying_ = what;
     nowPlayingList = playlistUuid;
     nowPlayingItem = itemUuid;
-    videoTrackSelected = -1;
-    videoTrackIsUserSelected = false;
-    audioTrackSelected = -1;
-    audioTrackIsUserSelected = false;
-    subtitleTrackSelected = -1;
-    subtitleTrackIsUserSelected = false;
+    activeVideoTrack = -1;
+    userSelectedVideoTrack = -1;
+    activeAudioTrack = -1;
+    userSelectedAudioTrack = -1;
+    activeSubtitlesTrack = -1;
+    userSelectedSubtitlesTrack = -1;
     setDeinterlace(deinterlaceMode_ == Deinterlace::Yes);
 
     if (!isRepeating)
@@ -848,9 +854,15 @@ void PlaybackManager::selectDesiredTracks()
                     "lastGoodTrack track auto selected: " + QString::number(lastGoodTrack));
         return lastGoodTrack;
     };
-    int64_t videoId = videoTrackIsUserSelected ? videoTrackSelected : -1;
-    int64_t audioId = audioTrackIsUserSelected ? audioTrackSelected : -1;
-    int64_t subsId = subtitleTrackIsUserSelected ? subtitleTrackSelected : -1;
+    bool isVideoTrackUserSelected = userSelectedVideoTrack > 0;
+    int64_t videoId = isVideoTrackUserSelected && videoList.contains(userSelectedVideoTrack)
+                      ? userSelectedVideoTrack : -1;
+    bool isAudioTrackUserSelected = userSelectedAudioTrack > 0;
+    int64_t audioId = isAudioTrackUserSelected && audioList.contains(userSelectedAudioTrack)
+                      ? userSelectedAudioTrack : -1;
+    bool isSubtitlesTrackUserSelected = userSelectedSubtitlesTrack > -1;
+    int64_t subsId = isSubtitlesTrackUserSelected && subtitleList.contains(userSelectedSubtitlesTrack)
+                     ? userSelectedSubtitlesTrack : -1;
 
     Logger::log(logModule, "videoId: " + QString::number(videoId));
     Logger::log(logModule, "audioId: " + QString::number(audioId));
@@ -878,23 +890,17 @@ void PlaybackManager::updateSubtitleTrack()
 
 void PlaybackManager::restoreAudioTrack(int64_t id)
 {
-    audioTrackSelected = id;
-    if (id > 0)
-        audioTrackIsUserSelected = true;
+    userSelectedAudioTrack = id;
 }
 
 void PlaybackManager::restoreSubtitleTrack(int64_t id)
 {
-    subtitleTrackSelected = id;
-    if (id > -1)
-        subtitleTrackIsUserSelected = true;
+    userSelectedSubtitlesTrack = id;
 }
 
 void PlaybackManager::restoreVideoTrack(int64_t id)
 {
-    videoTrackSelected = id;
-    if (id > 0)
-        videoTrackIsUserSelected = true;
+    userSelectedVideoTrack = id;
 }
 
 void PlaybackManager::setDeinterlaceMode(PlaybackManager::Deinterlace deinterlaceMode)
