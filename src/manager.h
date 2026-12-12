@@ -23,6 +23,7 @@ class MpvObject;
 class PlaylistWindow;
 
 class TrackData {
+    Q_DECLARE_TR_FUNCTIONS(TrackData)
 public:
     static TrackData fromMap(const QVariantMap &map);
     int64_t trackId = 0;

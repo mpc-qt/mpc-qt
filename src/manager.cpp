@@ -71,6 +71,8 @@ QString TrackData::formatted(const QString &nowPlayingTitle)
         output.append(QString("%1 ").arg(langName));
         output.append(QString("[%1] ").arg(lang));
     }
+    if (isExternal)
+        output.append(QString("[%1] ").arg(tr("external")));
     if (!codec.isEmpty() && !isImage) {
         if (!lang.isEmpty())
             output.append("(");
