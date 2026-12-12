@@ -5124,4 +5124,11 @@ arxiu multimèdia reproduït</translation>
         <translation>%p%</translation>
     </message>
 </context>
+<context>
+    <name>TrackData</name>
+    <message>
+        <source>external</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
 </TS>
