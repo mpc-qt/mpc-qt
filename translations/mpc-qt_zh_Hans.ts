@@ -4975,6 +4975,14 @@ media file played</source>
         <source>x</source>
         <translation>x</translation>
     </message>
+    <message>
+        <source>Remember position only for files longer than:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> min</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>StatusTime</name>

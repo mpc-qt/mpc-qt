@@ -1113,6 +1113,8 @@ void Flow::setupFlowConnections()
             this, &Flow::settingswindow_encodeTemplate);
     connect(settingsWindow, &SettingsWindow::screenshotFormat,
             this, &Flow::settingswindow_screenshotFormat);
+    connect(settingsWindow, &SettingsWindow::rememberFilePositionThreshold,
+            this, &Flow::settingswindow_rememberFilePositionThreshold);
 
     // playlistwindow -> this.storage
     connect(mainWindow->playlistWindow(), &PlaylistWindow::importPlaylist,
@@ -1742,7 +1744,7 @@ void Flow::manager_startedPlayingFile(QUrl url)
     if (rememberFilePosition) {
         // Check if there's a position saved in recents for this file
         foreach (TrackInfo track, recentFiles) {
-            if (track.url == url) {
+            if (track.url == url && track.length >= rememberFilePositionThreshold) {
                 position = track.position;
                 playbackManager->restoreVideoTrack(track.videoTrack);
                 playbackManager->restoreAudioTrack(track.audioTrack);
@@ -1895,6 +1897,11 @@ void Flow::settingswindow_screenshotFormat(const QString &fmt)
     this->screenshotFormat = fmt;
 }
 
+void Flow::settingswindow_rememberFilePositionThreshold(int minutes)
+{
+    this->rememberFilePositionThreshold = minutes * 60.0;
+}
+
 void Flow::favoriteswindow_favoriteTracks(const QList<TrackInfo> &files, const QList<TrackInfo> &streams)
 {
     // Remember our favorite files and streams for later
@@ -1930,7 +1937,8 @@ void Flow::updateRecentPosition(bool resetPosition)
     playbackManager->getCurrentTrackInfo(url, listUuid, itemUuid, title, length, position,
                                          videoTrack, audioTrack, subtitleTrack, hasVideo);
     if (!itemUuid.isNull() && !url.isEmpty() && (hasVideo || !rememberHistoryOnlyForVideos))
-        updateRecents(url, listUuid, itemUuid, title, length, resetPosition ? 0 : position,
+        updateRecents(url, listUuid, itemUuid, title, length,
+                      (resetPosition || length < rememberFilePositionThreshold) ? 0 : position,
                       videoTrack, audioTrack, subtitleTrack);
 }
 
