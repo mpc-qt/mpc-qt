@@ -5130,7 +5130,7 @@ fichier média lu</translation>
     <name>TrackData</name>
     <message>
         <source>external</source>
-        <translation type="unfinished"></translation>
+        <translation>externe</translation>
     </message>
 </context>
 </TS>
