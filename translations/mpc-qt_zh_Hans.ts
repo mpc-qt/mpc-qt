@@ -5074,7 +5074,7 @@ media file played</source>
     <name>TrackData</name>
     <message>
         <source>external</source>
-        <translation type="unfinished"></translation>
+        <translation>外部</translation>
     </message>
 </context>
 </TS>
