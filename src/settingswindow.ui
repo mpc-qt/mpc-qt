@@ -6395,7 +6395,7 @@ media file played</string>
               <item row="1" column="0">
                <widget class="QLabel" name="audioAutoloadPathLabel">
                 <property name="enabled">
-                 <bool>false</bool>
+                 <bool>true</bool>
                 </property>
                 <property name="text">
                  <string>Paths</string>
@@ -6407,7 +6407,7 @@ media file played</string>
                 <item>
                  <widget class="QLineEdit" name="audioAutoloadPath">
                   <property name="enabled">
-                   <bool>false</bool>
+                   <bool>true</bool>
                   </property>
                   <property name="placeholderText">
                    <string notr="true">./audio</string>
@@ -6417,7 +6417,7 @@ media file played</string>
                 <item>
                  <widget class="QPushButton" name="audioAutoloadPathReset">
                   <property name="enabled">
-                   <bool>false</bool>
+                   <bool>true</bool>
                   </property>
                   <property name="text">
                    <string>Reset</string>
@@ -6429,7 +6429,7 @@ media file played</string>
               <item row="2" column="0">
                <widget class="QLabel" name="audioAutoloadMatchLabel">
                 <property name="enabled">
-                 <bool>false</bool>
+                 <bool>true</bool>
                 </property>
                 <property name="text">
                  <string>Match</string>
@@ -6439,7 +6439,7 @@ media file played</string>
               <item row="2" column="1">
                <widget class="QComboBox" name="audioAutoloadMatch">
                 <property name="enabled">
-                 <bool>false</bool>
+                 <bool>true</bool>
                 </property>
                 <property name="currentIndex">
                  <number>0</number>
