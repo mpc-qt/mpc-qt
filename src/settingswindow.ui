@@ -8196,6 +8196,9 @@ media file played</string>
                <property name="enabled">
                 <bool>true</bool>
                </property>
+               <property name="suffix">
+                <string>%</string>
+               </property>
                <property name="minimum">
                 <number>5</number>
                </property>
