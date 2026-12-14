@@ -5146,7 +5146,7 @@ přehrávaný mediální soubor</translation>
     <name>TrackData</name>
     <message>
         <source>external</source>
-        <translation type="unfinished"></translation>
+        <translation>externí</translation>
     </message>
 </context>
 </TS>
