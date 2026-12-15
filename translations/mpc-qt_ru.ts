@@ -4676,6 +4676,14 @@ media file played</source>
         <translation>Показать всплывающую подсказку:</translation>
     </message>
     <message>
+        <source>Remember position only for files longer than:</source>
+        <translation>Запоминать позицию только для файлов дольше:</translation>
+    </message>
+    <message>
+        <source> min</source>
+        <translation> мин.</translation>
+    </message>
+    <message>
         <source>Change OSD font:</source>
         <translation>Изменить шрифт OSD:</translation>
     </message>

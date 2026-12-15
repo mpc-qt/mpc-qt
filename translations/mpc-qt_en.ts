@@ -4748,6 +4748,14 @@ media file played</translation>
         <translation>Show time tooltip:</translation>
     </message>
     <message>
+        <source>Remember position only for files longer than:</source>
+        <translation>Remember position only for files longer than:</translation>
+    </message>
+    <message>
+        <source> min</source>
+        <translation> min</translation>
+    </message>
+    <message>
         <source>Change OSD font:</source>
         <translation>Change OSD font:</translation>
     </message>

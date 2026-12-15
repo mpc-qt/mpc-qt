@@ -114,6 +114,7 @@ private slots:
     void settingswindow_screenshotTemplate(const QString &fmt);
     void settingswindow_encodeTemplate(const QString &fmt);
     void settingswindow_screenshotFormat(const QString &fmt);
+    void settingswindow_rememberFilePositionThreshold(int minutes);
     void favoriteswindow_favoriteTracks(const QList<TrackInfo> &files, const QList<TrackInfo> &streams);
     void favoriteswindow_favoriteTracksCancel();
 
@@ -181,6 +182,7 @@ private:
     QString screenshotTemplate;
     QString encodeTemplate;
     QString screenshotFormat;
+    double rememberFilePositionThreshold = 0;
 };
 
 #endif // MAIN_H

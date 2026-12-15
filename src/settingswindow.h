@@ -187,6 +187,7 @@ signals:
     void fallbackToFolder(bool yes);
     void loopFolder(bool yes);
     void volumeMax(int maximum);
+    void rememberFilePositionThreshold(int minutes);
     void mpvMouseEvents(bool yes);
     void mpvKeyEvents(bool yes);
     void videoPreview(bool enable, int heightPercent);

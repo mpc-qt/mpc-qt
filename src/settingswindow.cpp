@@ -1136,6 +1136,9 @@ void SettingsWindow::sendSignals()
     emit option("hr-seek-framedrop", WIDGET_LOOKUP(ui->tweaksSeekFramedrop).toBool());
     emit fallbackToFolder(WIDGET_LOOKUP(ui->tweaksOpenNextFile).toBool());
     emit loopFolder(WIDGET_LOOKUP(ui->tweaksLoopFolder).toBool());
+    emit rememberFilePositionThreshold(
+                WIDGET_LOOKUP(ui->tweaksRememberFilePositionThresholdEnabled).toBool() ?
+                WIDGET_LOOKUP(ui->tweaksRememberFilePositionThreshold).toInt() : 0);
     emit mpvMouseEvents(WIDGET_LOOKUP(ui->tweaksMpvMouseEvents).toBool());
     emit mpvKeyEvents(WIDGET_LOOKUP(ui->tweaksMpvKeyEvents).toBool());
     emit videoPreview(WIDGET_LOOKUP(ui->tweaksVideoPreview).toBool(), WIDGET_LOOKUP(ui->tweaksVideoPreviewHeight).toInt());
