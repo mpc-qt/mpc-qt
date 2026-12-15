@@ -458,7 +458,7 @@ OpenGL version: %2</source>
     </message>
     <message>
         <source>Close</source>
-        <translation type="unfinished">Закрыть</translation>
+        <translation>Закрыть</translation>
     </message>
 </context>
 <context>
@@ -5098,7 +5098,7 @@ media file played</source>
     <name>TrackData</name>
     <message>
         <source>external</source>
-        <translation type="unfinished"></translation>
+        <translation>внешн.</translation>
     </message>
 </context>
 </TS>
