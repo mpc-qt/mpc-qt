@@ -5101,11 +5101,11 @@ media file played</source>
     </message>
     <message>
         <source>Remember position only for files longer than:</source>
-        <translation type="unfinished"></translation>
+        <translation>次の長さを超えるファイルのみ、位置を記憶する :</translation>
     </message>
     <message>
         <source> min</source>
-        <translation type="unfinished"></translation>
+        <translation> 分</translation>
     </message>
 </context>
 <context>
