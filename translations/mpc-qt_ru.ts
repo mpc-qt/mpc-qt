@@ -196,11 +196,11 @@
     </message>
     <message>
         <source>Skip Backward / Previous</source>
-        <translation>Переход назад / Предыдущий</translation>
+        <translation>Переход назад / Предыдущая</translation>
     </message>
     <message>
         <source>Skip Forward / Next</source>
-        <translation>Переход вперёд / Следующий</translation>
+        <translation>Переход вперёд / Следующая</translation>
     </message>
     <message>
         <source>Shortcut already used</source>
@@ -388,7 +388,7 @@ OpenGL version: %2</source>
     </message>
     <message>
         <source>Go!</source>
-        <translation>Вперед!</translation>
+        <translation>Перейти!</translation>
     </message>
     <message>
         <source>Frame</source>
@@ -396,7 +396,7 @@ OpenGL version: %2</source>
     </message>
     <message>
         <source>Enter a timecode using the format [hh:]mm:ss.ms to jump to a specified time. You do not need to enter the separators explicitely.</source>
-        <translation>Введите временной код в формате «чч:мм:сс.мс», чтобы перейти к указанному моменту времени. Разделители вводить явно не нужно.</translation>
+        <translation>Используйте время в формате «чч:мм:сс.мс», чтобы перейти к указанному моменту. Разделители вводить не нужно.</translation>
     </message>
 </context>
 <context>
@@ -830,7 +830,7 @@ No action will be triggered.</source>
     </message>
     <message>
         <source>&amp;Minimal</source>
-        <translation>&amp;Минимальные</translation>
+        <translation>&amp;Минимальный</translation>
     </message>
     <message>
         <source>1</source>
@@ -838,7 +838,7 @@ No action will be triggered.</source>
     </message>
     <message>
         <source>&amp;Compact</source>
-        <translation>&amp;Компактные</translation>
+        <translation>&amp;Компактный</translation>
     </message>
     <message>
         <source>2</source>
@@ -846,7 +846,7 @@ No action will be triggered.</source>
     </message>
     <message>
         <source>&amp;Normal</source>
-        <translation>&amp;Нормальные</translation>
+        <translation>&amp;Нормальный</translation>
     </message>
     <message>
         <source>3</source>
@@ -1038,7 +1038,7 @@ No action will be triggered.</source>
     </message>
     <message>
         <source>&amp;Previous</source>
-        <translation>&amp;Предыдущий</translation>
+        <translation>&amp;Предыдущая</translation>
     </message>
     <message>
         <source>PgUp</source>
@@ -1046,7 +1046,7 @@ No action will be triggered.</source>
     </message>
     <message>
         <source>&amp;Next</source>
-        <translation>&amp;Следующий</translation>
+        <translation>&amp;Следующая</translation>
     </message>
     <message>
         <source>PgDown</source>
@@ -1106,7 +1106,7 @@ No action will be triggered.</source>
     </message>
     <message>
         <source>&amp;About This Program...</source>
-        <translation>&amp;Об этой программе...</translation>
+        <translation>&amp;О программе...</translation>
     </message>
     <message>
         <source>Open &amp;Network Stream...</source>
@@ -1658,7 +1658,7 @@ No action will be triggered.</source>
     </message>
     <message>
         <source>&amp;Show OSD Timer</source>
-        <translation>&amp;Показывать таймер экранного уведомления</translation>
+        <translation>&amp;Показать время на экране</translation>
     </message>
     <message>
         <source>I</source>
@@ -2354,7 +2354,7 @@ No action will be triggered.</source>
     </message>
     <message>
         <source>Sort By Label</source>
-        <translation>Сортировать по метке</translation>
+        <translation>Сортировать по названию</translation>
     </message>
     <message>
         <source>Sort By Url</source>
@@ -4004,7 +4004,7 @@ media file played</source>
     </message>
     <message>
         <source>Fix timing</source>
-        <translation>Исправление синхронности</translation>
+        <translation>Поправить тайминг</translation>
     </message>
     <message>
         <source>Clear on seek</source>
@@ -4421,7 +4421,7 @@ media file played</source>
     </message>
     <message>
         <source>Use additive speed step</source>
-        <translation>Используйте аддитивный шаг скорости</translation>
+        <translation>Использовать аддитивный шаг скорости</translation>
     </message>
     <message>
         <source>Prefer external subtitles over embedded subtitles</source>
@@ -4661,7 +4661,7 @@ media file played</source>
     </message>
     <message>
         <source>Show OSD timer on seek</source>
-        <translation>При поиске показывать таймер на экране</translation>
+        <translation>При поиске показывать время на экране</translation>
     </message>
     <message>
         <source>Normal step</source>
@@ -5055,7 +5055,7 @@ media file played</source>
     </message>
     <message>
         <source>&amp;Browse...</source>
-        <translation>&amp;Просмотр...</translation>
+        <translation>&amp;Обзор...</translation>
     </message>
     <message>
         <source>Image</source>
@@ -5079,7 +5079,7 @@ media file played</source>
     </message>
     <message>
         <source>&amp;Go!</source>
-        <translation>Пере&amp;ход!</translation>
+        <translation>&amp;Начать!</translation>
     </message>
     <message>
         <source>Thu&amp;mbnail</source>
