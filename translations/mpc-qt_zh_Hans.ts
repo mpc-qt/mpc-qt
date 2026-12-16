@@ -4977,11 +4977,11 @@ media file played</source>
     </message>
     <message>
         <source>Remember position only for files longer than:</source>
-        <translation type="unfinished"></translation>
+        <translation>仅记住长度超过以下值的文件的位置：</translation>
     </message>
     <message>
         <source> min</source>
-        <translation type="unfinished"></translation>
+        <translation> 分钟</translation>
     </message>
 </context>
 <context>
