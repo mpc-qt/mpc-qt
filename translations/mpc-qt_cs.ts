@@ -5057,11 +5057,11 @@ přehrávaný mediální soubor</translation>
     </message>
     <message>
         <source>Remember position only for files longer than:</source>
-        <translation type="unfinished"></translation>
+        <translation>Pamatovat si pozici pouze pro soubory delší než:</translation>
     </message>
     <message>
         <source> min</source>
-        <translation type="unfinished"></translation>
+        <translation> min</translation>
     </message>
 </context>
 <context>
