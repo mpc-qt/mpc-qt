@@ -2029,7 +2029,7 @@ void MainWindow::setFavoriteTracks(QList<TrackInfo> files, QList<TrackInfo> stre
             a->setText(t.title);
             connect(a, &QAction::triggered,
                     a, [t, this]() {
-                emit this->recentOpened(t);
+                emit favoriteOpened(t);
             });
             addAction(a);
         }
