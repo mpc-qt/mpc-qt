@@ -5033,11 +5033,11 @@ fichier média lu</translation>
     </message>
     <message>
         <source>Remember position only for files longer than:</source>
-        <translation type="unfinished"></translation>
+        <translation>Enregistrer la position uniquement pour les fichiers d&apos;au moins&#xa0;:</translation>
     </message>
     <message>
         <source> min</source>
-        <translation type="unfinished"></translation>
+        <translation> min</translation>
     </message>
 </context>
 <context>
