@@ -17,6 +17,10 @@
 struct Track {
     int64_t id;
     QString title;
+    friend bool operator==(const Track& track, const int64_t otherTrackId)
+    {
+        return track.id == otherTrackId;
+    }
 };
 
 class MpvObject;
@@ -284,12 +288,12 @@ private:
 
     QStringList audioLangPref;
     QStringList subtitleLangPref;
-    int64_t videoTrackSelected = -1;
-    bool videoTrackIsUserSelected = false;
-    int64_t audioTrackSelected = -1;
-    bool audioTrackIsUserSelected = false;
-    int64_t subtitleTrackSelected = -1;
-    bool subtitleTrackIsUserSelected = false;
+    int64_t activeVideoTrack = -1;
+    int64_t userSelectedVideoTrack = -1;
+    int64_t activeAudioTrack = -1;
+    int64_t userSelectedAudioTrack = -1;
+    int64_t activeSubtitlesTrack = -1;
+    int64_t userSelectedSubtitlesTrack = -1;
     int64_t subtitleTrackActive = 0;
     bool subtitleEnabled = true;
     bool subtitlesIgnoreEmbedded = false;
