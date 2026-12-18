@@ -75,6 +75,7 @@ const QSet<QString> Helpers::audioVideoFileExtensions {
     "nsv",
     "gxf",
     "mxf",
+    "vp6",
     // Windows Media formats
     "wma",
     "wm",
