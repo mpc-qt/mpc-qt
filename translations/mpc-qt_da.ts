@@ -5,7 +5,7 @@
     <name>About</name>
     <message>
         <source>Development Build</source>
-        <translation type="unfinished">Development Build</translation>
+        <translation>Udviklingsversion</translation>
     </message>
     <message>
         <source>Version %1</source>
@@ -13,7 +13,7 @@
     </message>
     <message>
         <source>Built on %1 at %2</source>
-        <translation type="unfinished">Built on %1 at %2</translation>
+        <translation>Kompileret den %1 kl. %2</translation>
     </message>
     <message>
         <source>(Unknown)</source>
@@ -456,7 +456,7 @@ OpenGL version: %2</source>
     </message>
     <message>
         <source>Clear</source>
-        <translation type="unfinished">Clear</translation>
+        <translation>Ryd</translation>
     </message>
     <message>
         <source>Save File</source>
@@ -1903,7 +1903,7 @@ No action will be triggered.</source>
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished">Yes</translation>
+        <translation>Ja</translation>
     </message>
     <message>
         <source>Auto</source>
@@ -1966,7 +1966,7 @@ No action will be triggered.</source>
     </message>
     <message>
         <source>Left</source>
-        <translation type="unfinished">Left</translation>
+        <translation>Venstre</translation>
     </message>
     <message>
         <source>Right</source>
@@ -3941,7 +3941,7 @@ media file played</source>
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished">Yes</translation>
+        <translation>Ja</translation>
     </message>
     <message>
         <source>Yes and only zoom signs</source>
