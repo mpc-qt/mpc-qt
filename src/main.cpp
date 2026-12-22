@@ -1033,6 +1033,8 @@ void Flow::setupFlowConnections()
             this, &Flow::loadPlaylistsBackup);
     connect(mainWindow, &MainWindow::recentOpened,
             this, &Flow::mainwindow_recentOpened);
+    connect(mainWindow, &MainWindow::favoriteOpened,
+            this, &Flow::mainwindow_favoriteOpened);
     connect(mainWindow, &MainWindow::recentClear,
             this, &Flow::mainwindow_recentClear);
     connect(mainWindow, &MainWindow::takeImage,
@@ -1580,6 +1582,17 @@ void Flow::mainwindow_recentOpened(const TrackInfo &track)
     }
     else
         playbackManager->openFile(track.url);
+}
+
+void Flow::mainwindow_favoriteOpened(const TrackInfo &track)
+{
+    mainwindow_recentOpened(track);
+
+    if (track.position > 0)
+        playbackManager->navigateToTime(track.position);
+    playbackManager->restoreVideoTrack(track.videoTrack);
+    playbackManager->restoreAudioTrack(track.audioTrack);
+    playbackManager->restoreSubtitleTrack(track.subtitleTrack);
 }
 
 void Flow::mainwindow_recentClear()
