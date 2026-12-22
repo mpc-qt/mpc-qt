@@ -48,7 +48,7 @@ void PropertiesWindow::setFileName(const QString &filename)
     ui->clipFilename->setText(text);
 
     QMimeDatabase db;
-    QMimeType mime = db.mimeTypeForFile(filename);
+    QMimeType mime = filename.isEmpty() ? QMimeType() : db.mimeTypeForFile(filename);
     QIcon icon = QIcon::fromTheme(mime.iconName(), QIcon(":/images/icon.png"));
     ui->detailsIcon->setPixmap(icon.pixmap(32, 32));
     ui->clipIcon->setPixmap(icon.pixmap(32, 32));
