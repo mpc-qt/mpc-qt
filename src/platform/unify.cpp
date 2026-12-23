@@ -1,11 +1,14 @@
 #include <QObject>
 #include <QProcess>
 #include <QApplication>
+#include <QDir>
 #include "logger.h"
 #include "unify.h"
 
 // Platform includes
 #if defined(Q_OS_WIN)
+#include <windows.h>
+#include <shlobj.h>
 #include "devicemanager_win.h"
 #include "screensaver_win.h"
 #elif defined(Q_OS_MACOS)
@@ -98,6 +101,23 @@ bool Platform::isWindowsOnArm()
         || nativeMachine == IMAGE_FILE_MACHINE_ARMNT;
 #else
     return false;
+#endif
+}
+
+void Platform::addRecentDocument(const QUrl &url)
+{
+#if defined(Q_OS_WIN)
+    // Windows only adds a file to our taskbar jump list (and to Explorer's
+    // recent files) when the shell opens it, e.g. a double-click in
+    // Explorer.  Files handed to us by other programs, such as a torrent
+    // client or a file manager, or opened from our own playlist would
+    // otherwise never show up there.  This is what MPC-HC does too.
+    if (!url.isLocalFile())
+        return;
+    QString path = QDir::toNativeSeparators(url.toLocalFile());
+    SHAddToRecentDocs(SHARD_PATHW, path.utf16());
+#else
+    Q_UNUSED(url);
 #endif
 }
 

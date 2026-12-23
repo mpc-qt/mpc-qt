@@ -3,6 +3,7 @@
 
 #include <QWidget>
 #include <QString>
+#include <QUrl>
 
 class DeviceManager;
 class ScreenSaver;
@@ -21,6 +22,7 @@ namespace Platform {
     bool tiledDesktopsExist();
     bool tilingDesktopActive();
     bool isWindowsOnArm();
+    void addRecentDocument(const QUrl &url);
 }
 
 #endif // PLATFORM_ALL_H
