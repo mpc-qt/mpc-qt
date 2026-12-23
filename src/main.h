@@ -146,6 +146,7 @@ private:
     QVariantMap settings;
     QVariantMap keyMap;
     QList<TrackInfo> recentFiles;
+    QUrl lastRecentDocument;
     QList<TrackInfo> favoriteFiles;
     QList<TrackInfo> favoriteStreams;
 
