@@ -1974,6 +1974,13 @@ void Flow::updateRecents(QUrl url, QUuid listUuid, QUuid itemUuid, QString title
 
     // Notify (2022-03: the main window) that the recents have changed
     mainWindow->setRecentDocuments(recentFiles);
+
+    // Tell the OS too (the taskbar jump list on Windows).  We get here
+    // every time the position is saved, so only do it once per file.
+    if (url != lastRecentDocument) {
+        lastRecentDocument = url;
+        Platform::addRecentDocument(url);
+    }
 }
 
 void Flow::endProgram()
