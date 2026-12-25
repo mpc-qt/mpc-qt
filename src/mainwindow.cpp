@@ -3347,6 +3347,11 @@ void MainWindow::on_actionFlipHorizontal_toggled(bool checked)
     emit videoFilter("hflip", "", checked);
 }
 
+void MainWindow::resetVideoRotation()
+{
+    on_actionResetRotate_triggered();
+}
+
 void MainWindow::on_actionResetRotate_triggered()
 {
     currentAngle = 0;

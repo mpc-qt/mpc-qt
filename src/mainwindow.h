@@ -321,6 +321,7 @@ public slots:
     void setAudioBitrate(double bitrate);
     void setVideoBitrate(double bitrate);
     void setIsVideo(bool isVideo);
+    void resetVideoRotation();
     void setVideoPreviewItem(QUrl itemUrl);
     void setWindowShouldBeRaised(bool yes);
     void logWindowClosed();

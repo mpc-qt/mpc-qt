@@ -815,6 +815,8 @@ void Flow::setupManagerConnections()
     // manager -> settings
     connect(playbackManager, &PlaybackManager::videoFilter,
             settingsWindow, &SettingsWindow::setVideoFilter);
+    connect(playbackManager, &PlaybackManager::aboutToStartPlayingFile,
+            mainWindow, &MainWindow::resetVideoRotation);
 
     // goto -> manager
     connect(gotoWindow, &GoToWindow::goTo,
