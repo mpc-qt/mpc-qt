@@ -69,6 +69,7 @@ protected:
     void wheelEvent(QWheelEvent *event);
     void dragEnterEvent(QDragEnterEvent *event);
     void dropEvent(QDropEvent *event);
+    void keyPressEvent(QKeyEvent *event) override;
 
 private:
     bool mouseStateEvent(const MouseState &state);

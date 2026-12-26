@@ -1902,6 +1902,10 @@ No action will be triggered.</source>
         <source>Res&amp;tore Playlist</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>F</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>MouseState</name>
