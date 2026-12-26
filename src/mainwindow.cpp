@@ -646,6 +646,15 @@ void MainWindow::dropEvent(QDropEvent *event)
     emit severalFilesOpened(event->mimeData()->urls(), true);
 }
 
+void MainWindow::keyPressEvent(QKeyEvent *event)
+{
+    if ((event->key() == Qt::Key_Return && event->modifiers() == Qt::AltModifier) ||
+        (event->key() == Qt::Key_F11 && !event->modifiers()))
+        on_actionViewFullscreen_toggled(!fullscreenMode_);
+    else
+        QWidget::keyPressEvent(event);
+}
+
 bool MainWindow::mouseStateEvent(const MouseState &state)
 {
     MouseStateMap &mouseMap = fullscreenMode_ ? mouseMapFullscreen
