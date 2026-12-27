@@ -1477,6 +1477,15 @@ static QString getMpvErrorMessage(int errorCode) {
         case MPV_ERROR_INVALID_PARAMETER:
             errorMessage = "MPV_ERROR_INVALID_PARAMETER";
             break;
+        case MPV_ERROR_OPTION_NOT_FOUND:
+            errorMessage = "MPV_ERROR_OPTION_NOT_FOUND";
+            break;
+        case MPV_ERROR_OPTION_FORMAT:
+            errorMessage = "MPV_ERROR_OPTION_FORMAT";
+            break;
+        case MPV_ERROR_OPTION_ERROR:
+            errorMessage = "MPV_ERROR_OPTION_ERROR";
+            break;
         case MPV_ERROR_PROPERTY_NOT_FOUND:
             errorMessage = "MPV_ERROR_PROPERTY_NOT_FOUND";
             break;
