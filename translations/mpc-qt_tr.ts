@@ -578,7 +578,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>&amp;Presets</source>
-        <translation>Ö&amp;nayarlar</translation>
+        <translation>&amp;Hazır Ayarlar</translation>
     </message>
     <message>
         <source>&amp;Zoom</source>
@@ -902,7 +902,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>&amp;Default</source>
-        <translation>Ö&amp;ntanımlı</translation>
+        <translation>&amp;Varsayılan</translation>
     </message>
     <message>
         <source>&amp;Always</source>
@@ -1838,7 +1838,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>&amp;Input Cache Statistics</source>
-        <translation>&amp;Giriş Önbelleği İstatistikleri</translation>
+        <translation>&amp;Giriş Ön Belleği İstatistikleri</translation>
     </message>
     <message>
         <source>&amp;Previous Subtitles track</source>
@@ -2808,7 +2808,7 @@ Değiştirmek istiyor musunuz?</translation>
     </message>
     <message>
         <source>Default Style</source>
-        <translation>Öntanımlı Biçem</translation>
+        <translation>Varsayılan Stil</translation>
     </message>
     <message>
         <source>Misc</source>
@@ -3092,7 +3092,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Autofitting in tiling window managers requires that the window be in floating mode.</source>
-        <translation>Döşemeli pencere yöneticilerinde kendiliğinden sığdırmak, pencerenin yüzer kipte olmasını gerektirir.</translation>
+        <translation>Döşemeli pencere yöneticilerinde otomatik sığdırmak, pencerenin yüzer kipte olmasını gerektirir.</translation>
     </message>
     <message>
         <source>Use Qt&apos;s inbuilt fusion style</source>
@@ -3100,7 +3100,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Default track preference</source>
-        <translation>Öntanımlı parça tercihi</translation>
+        <translation>Varsayılan parça tercihi</translation>
     </message>
     <message>
         <source>Mouse hiding</source>
@@ -3180,7 +3180,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Presets</source>
-        <translation>Önayarlar</translation>
+        <translation>Hazır Ayarlar</translation>
     </message>
     <message>
         <source>Plain</source>
@@ -3788,7 +3788,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Shader presets</source>
-        <translation>Gölgelendirici önayarları</translation>
+        <translation>Gölgelendirici hazır ayarları</translation>
     </message>
     <message>
         <source>Save</source>
@@ -3864,7 +3864,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation>Öntanımlı</translation>
+        <translation>Varsayılan</translation>
     </message>
     <message>
         <source>Non reference</source>
@@ -4493,7 +4493,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Default page</source>
-        <translation>Öntanımlı sayfa</translation>
+        <translation>Varsayılan sayfa</translation>
     </message>
     <message>
         <source>index.html</source>
@@ -4549,7 +4549,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Default After Playback action:</source>
-        <translation>Öntanımlı oynatma sonrası eylemi:</translation>
+        <translation>Varsayılan oynatma sonrası eylemi:</translation>
     </message>
     <message>
         <source>Do nothing</source>
@@ -4857,7 +4857,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Preset applied</source>
-        <translation>Önayar uygulandı</translation>
+        <translation>Hazır ayar uygulandı</translation>
     </message>
     <message>
         <source>Position ASS subs relative to the video frame</source>
@@ -5009,7 +5009,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Show video preview (restart required), set its height to (% of screen):</source>
-        <translation>Video önizlemesini göster (yeniden başlatma gerekir), yüksekliğini (ekran yüzdesine) ayarla:</translation>
+        <translation>Video ön izlemesini göster (yeniden başlatma gerekir), yüksekliğini (ekran yüzdesine) ayarla:</translation>
     </message>
     <message>
         <source>Minimize to tray</source>
