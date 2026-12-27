@@ -140,7 +140,7 @@
     </message>
     <message>
         <source>Increase Subtitles Delay</source>
-        <translation>Alt Yazıların Gecikmesini Arttır</translation>
+        <translation>Alt Yazıların Gecikmesini Artır</translation>
     </message>
     <message>
         <source>Decrease Audio Delay</source>
@@ -148,7 +148,7 @@
     </message>
     <message>
         <source>Increase Audio Delay</source>
-        <translation>Ses Gecikmesini Arttır</translation>
+        <translation>Ses Gecikmesini Artır</translation>
     </message>
     <message>
         <source>16:9 Aspect ratio</source>
@@ -3096,7 +3096,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Use Qt&apos;s inbuilt fusion style</source>
-        <translation>Qt’nin yerleşik biçemini kullan</translation>
+        <translation>Qt’nin yerleşik stilini kullan</translation>
     </message>
     <message>
         <source>Default track preference</source>
@@ -4073,7 +4073,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Style</source>
-        <translation>Biçem</translation>
+        <translation>Stil</translation>
     </message>
     <message>
         <source>Bold</source>
@@ -4537,11 +4537,11 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Stylesheet</source>
-        <translation>Biçem Sayfası</translation>
+        <translation>Stil Sayfası</translation>
     </message>
     <message>
         <source>Application Stylesheet</source>
-        <translation>Uygulama Biçem Sayfası</translation>
+        <translation>Uygulama Stil Sayfası</translation>
     </message>
     <message>
         <source>High-contrast timeline and volume sliders</source>
@@ -4881,7 +4881,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Border and background style</source>
-        <translation>Kenarlık ve arka plan biçemi</translation>
+        <translation>Kenarlık ve arka plan stili</translation>
     </message>
     <message>
         <source>Translucid background box</source>
