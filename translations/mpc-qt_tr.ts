@@ -128,19 +128,19 @@
     </message>
     <message>
         <source>Move Subtitles Up</source>
-        <translation>Altyazıları Yukarı Taşı</translation>
+        <translation>Alt Yazıları Yukarı Taşı</translation>
     </message>
     <message>
         <source>Move Subtitles Down</source>
-        <translation>Altyazıları Aşağı Taşı</translation>
+        <translation>Alt Yazıları Aşağı Taşı</translation>
     </message>
     <message>
         <source>Decrease Subtitles Delay</source>
-        <translation>Altyazıların Gecikmesini Azalt</translation>
+        <translation>Alt Yazıların Gecikmesini Azalt</translation>
     </message>
     <message>
         <source>Increase Subtitles Delay</source>
-        <translation>Altyazıların Gecikmesini Arttır</translation>
+        <translation>Alt Yazıların Gecikmesini Arttır</translation>
     </message>
     <message>
         <source>Decrease Audio Delay</source>
@@ -208,12 +208,12 @@
     </message>
     <message>
         <source>Shortcut already used</source>
-        <translation>Kısayol halihazırda kullanılıyor</translation>
+        <translation>Kısayol hâlihazırda kullanılıyor</translation>
     </message>
     <message>
         <source>&quot;%1&quot; is already used by &quot;%2&quot;.
 Do you want to use it for &quot;%3&quot; instead?</source>
-        <translation>“%1”, halihazırda “%2” tarafından kullanılıyor.
+        <translation>“%1”, hâlihazırda “%2” tarafından kullanılıyor.
 Bunun yerine “%3” için kullanmak ister misiniz?</translation>
     </message>
     <message>
@@ -462,7 +462,7 @@ OpenGL sürümü: %2</translation>
     </message>
     <message>
         <source>Close</source>
-        <translation type="unfinished">Kapat</translation>
+        <translation>Kapat</translation>
     </message>
 </context>
 <context>
@@ -570,7 +570,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>Subtitle Data&amp;base</source>
-        <translation>Altyazı V&amp;eritabanı</translation>
+        <translation>Alt Yazı V&amp;eri Tabanı</translation>
     </message>
     <message>
         <source>&amp;View</source>
@@ -602,7 +602,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>Su&amp;btitles</source>
-        <translation>&amp;Altyazılar</translation>
+        <translation>&amp;Alt Yazılar</translation>
     </message>
     <message>
         <source>&amp;Video Stream</source>
@@ -714,7 +714,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>Save S&amp;ubtitle...</source>
-        <translation>Altyazıyı K&amp;aydet…</translation>
+        <translation>Alt Yazıyı K&amp;aydet…</translation>
     </message>
     <message>
         <source>Ctrl+S</source>
@@ -802,7 +802,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>Su&amp;bresync</source>
-        <translation>Altyazıları Y&amp;eniden Eşzamanla</translation>
+        <translation>Alt Yazıları Y&amp;eniden Eşzamanla</translation>
     </message>
     <message>
         <source>Ctrl+6</source>
@@ -1082,7 +1082,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>&amp;Subtitle Menu</source>
-        <translation>&amp;Altyazı Menüsü</translation>
+        <translation>&amp;Alt Yazı Menüsü</translation>
     </message>
     <message>
         <source>&amp;Audio Menu</source>
@@ -1434,7 +1434,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>Enable &amp;Subtitles</source>
-        <translation>&amp;Altyazıları Etkinleştir</translation>
+        <translation>&amp;Alt Yazıları Etkinleştir</translation>
     </message>
     <message>
         <source>&amp;Next Subtitle</source>
@@ -1554,7 +1554,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>Open Subtitle</source>
-        <translation>Altyazı Aç</translation>
+        <translation>Alt Yazı Aç</translation>
     </message>
     <message>
         <source>Development Build</source>
@@ -1622,7 +1622,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>&amp;Copy Subtitle</source>
-        <translation>Altyazıyı Ko&amp;pyala</translation>
+        <translation>Alt Yazıyı Ko&amp;pyala</translation>
     </message>
     <message>
         <source>Controls in Fullscreen</source>
@@ -1654,7 +1654,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>Subtitles</source>
-        <translation>Altyazılar</translation>
+        <translation>Alt Yazılar</translation>
     </message>
     <message>
         <source>Mute</source>
@@ -1842,11 +1842,11 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>&amp;Previous Subtitles track</source>
-        <translation>Ön&amp;ceki Altyazı Parçası</translation>
+        <translation>Ön&amp;ceki Alt Yazı Parçası</translation>
     </message>
     <message>
         <source>&amp;Next Subtitles track</source>
-        <translation>S&amp;onraki Altyazı Parçası</translation>
+        <translation>S&amp;onraki Alt Yazı Parçası</translation>
     </message>
     <message>
         <source>&amp;Filters</source>
@@ -2002,11 +2002,11 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>&amp;Reload Subtitles File</source>
-        <translation>Altyazı Dosyasını &amp;Yeniden Yükle</translation>
+        <translation>Alt Yazı Dosyasını &amp;Yeniden Yükle</translation>
     </message>
     <message>
         <source>&amp;Load Subtitles File...</source>
-        <translation>Altyazı Dosyası &amp;Yükle...</translation>
+        <translation>Alt Yazı Dosyası &amp;Yükle...</translation>
     </message>
     <message>
         <source>&amp;New Playlist</source>
@@ -2187,7 +2187,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     <name>MpvObject</name>
     <message>
         <source>Subtitles delay: %1 ms</source>
-        <translation>Altyazı gecikmesi: %1 ms</translation>
+        <translation>Alt yazı gecikmesi: %1 ms</translation>
     </message>
     <message>
         <source>Audio delay: %1 ms</source>
@@ -2206,7 +2206,7 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>&amp;Subtitles</source>
-        <translation>&amp;Altyazılar</translation>
+        <translation>&amp;Alt Yazılar</translation>
     </message>
     <message>
         <source>Select File</source>
@@ -2280,15 +2280,15 @@ Herhangi bir eylem tetiklenmeyecek.</translation>
     </message>
     <message>
         <source>Subtitles track: </source>
-        <translation>Altyazı parçası: </translation>
+        <translation>Alt yazı parçası: </translation>
     </message>
     <message>
         <source>Subtitles: on</source>
-        <translation>Altyazılar: Açık</translation>
+        <translation>Alt yazılar: Açık</translation>
     </message>
     <message>
         <source>Subtitles: off</source>
-        <translation>Altyazılar: Kapalı</translation>
+        <translation>Alt yazılar: Kapalı</translation>
     </message>
     <message>
         <source>File moved to recycle bin: %1</source>
@@ -2599,7 +2599,7 @@ Değiştirmek istiyor musunuz?</translation>
     </message>
     <message>
         <source>Subtitles</source>
-        <translation>Altyazılar</translation>
+        <translation>Alt Yazılar</translation>
     </message>
     <message>
         <source>General</source>
@@ -2634,7 +2634,7 @@ Değiştirmek istiyor musunuz?</translation>
     </message>
     <message>
         <source>All Subtitles (*.%1);;All Files (*.*)</source>
-        <translation>Tüm altyazılar (*.%1);;Tüm dosyalar (*.*)</translation>
+        <translation>Tüm alt yazılar (*.%1);;Tüm dosyalar (*.*)</translation>
     </message>
     <message>
         <source>Window text</source>
@@ -2804,7 +2804,7 @@ Değiştirmek istiyor musunuz?</translation>
     </message>
     <message>
         <source>Subtitles</source>
-        <translation>Altyazılar</translation>
+        <translation>Alt Yazılar</translation>
     </message>
     <message>
         <source>Default Style</source>
@@ -3268,7 +3268,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Blend subtitles</source>
-        <translation>Altyazıları harmanla</translation>
+        <translation>Alt yazıları harmanla</translation>
     </message>
     <message>
         <source>Sigmoidized upscaling</source>
@@ -4101,7 +4101,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Position subs relative to the video frame</source>
-        <translation>Altyazıları video karesine göreceli olarak konumlandır</translation>
+        <translation>Alt yazıları video karesine göreceli olarak konumlandır</translation>
     </message>
     <message>
         <source>Colors</source>
@@ -4117,7 +4117,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Prefer forced and/or default subtitle tracks</source>
-        <translation>Zorlanmış ve/veya öntanımlı altyazı parçalarını yeğle</translation>
+        <translation>Zorlanmış ve/veya varsayılan alt yazı parçalarını yeğle</translation>
     </message>
     <message>
         <source>Automatically load external subtitles</source>
@@ -4145,11 +4145,11 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Online database</source>
-        <translation>Çevrim içi veritabanı</translation>
+        <translation>Çevrim içi veri tabanı</translation>
     </message>
     <message>
         <source>Base url of the online subtitle database:</source>
-        <translation>Çevrim içi altyazı veritabanının taban URL’si:</translation>
+        <translation>Çevrim içi alt yazı veri tabanının taban URL’si:</translation>
     </message>
     <message>
         <source>https://</source>
@@ -4225,7 +4225,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Hardsub</source>
-        <translation>Zorlanmış altyazı</translation>
+        <translation>Zorlanmış alt yazı</translation>
     </message>
     <message>
         <source>Filesi&amp;ze</source>
@@ -4473,11 +4473,11 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Prefer external subtitles over embedded subtitles</source>
-        <translation>Gömülü altyazılar yerine dış altyazıları yeğle</translation>
+        <translation>Gömülü alt yazılar yerine dış alt yazıları yeğle</translation>
     </message>
     <message>
         <source>Ignore embedded subtitles</source>
-        <translation>Gömülü altyazıları yok say</translation>
+        <translation>Gömülü alt yazıları yok say</translation>
     </message>
     <message>
         <source>Web Interface</source>
@@ -4817,7 +4817,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Remove subtitles additions for the deaf or hard-of-hearing (SDH)</source>
-        <translation>Sağır veya işitme güçlüğü çekenler (SDH) için altyazı eklerini kaldır</translation>
+        <translation>Sağır veya işitme güçlüğü çekenler (SDH) için alt yazı eklerini kaldır</translation>
     </message>
     <message>
         <source>Requires restarting the application to apply changes</source>
@@ -4861,7 +4861,7 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Position ASS subs relative to the video frame</source>
-        <translation>ASS altyazılarını video karesine göreceli olarak konumlandır</translation>
+        <translation>ASS alt yazılarını video karesine göreceli olarak konumlandır</translation>
     </message>
     <message>
         <source>Remember Quick Playlist content</source>
@@ -5065,11 +5065,11 @@ yeni bir &amp;oynatıcı aç</translation>
     </message>
     <message>
         <source>Remember position only for files longer than:</source>
-        <translation type="unfinished"></translation>
+        <translation>Yalnızca şundan daha uzun dosyalar için konumu anımsa:</translation>
     </message>
     <message>
         <source> min</source>
-        <translation type="unfinished"></translation>
+        <translation> dak.</translation>
     </message>
 </context>
 <context>
@@ -5162,7 +5162,7 @@ yeni bir &amp;oynatıcı aç</translation>
     <name>TrackData</name>
     <message>
         <source>external</source>
-        <translation type="unfinished"></translation>
+        <translation>dış</translation>
     </message>
 </context>
 </TS>
