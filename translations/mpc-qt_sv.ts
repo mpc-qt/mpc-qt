@@ -2050,7 +2050,7 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>F</source>
-        <translation type="unfinished"></translation>
+        <translation>F</translation>
     </message>
 </context>
 <context>
