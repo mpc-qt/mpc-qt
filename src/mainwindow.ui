@@ -1520,7 +1520,7 @@
     <string>F&amp;ullscreen</string>
    </property>
    <property name="shortcut">
-    <string notr="true">Alt+Return</string>
+    <string>F</string>
    </property>
   </action>
   <action name="actionViewZoom050">

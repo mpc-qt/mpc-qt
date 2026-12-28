@@ -2048,6 +2048,10 @@ Ingen åtgärd utförs.</translation>
         <source>Res&amp;tore Playlist</source>
         <translation>Res &amp; tore spellista</translation>
     </message>
+    <message>
+        <source>F</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>MouseState</name>
