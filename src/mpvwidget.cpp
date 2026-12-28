@@ -490,7 +490,7 @@ QString MpvObject::formatFiltersList(const QList<QPair<QString, QString>> &filte
 
 void MpvObject::setSubFile(QString filename)
 {
-    emit ctrlSetPropertyVariant("sub-files", filename);
+    emit ctrlSetOptionVariant("sub-files", filename);
 }
 
 void MpvObject::addSubFile(QString filename)
@@ -717,17 +717,17 @@ bool MpvObject::clientDebuggingMessages()
     return debugMessages;
 }
 
-void MpvObject::setCachedMpvProperty(const QString &property, const QVariant &value)
+void MpvObject::setCachedMpvOption(const QString &option, const QVariant &value)
 {
-    if (cachedState.contains(property) && cachedState.value(property) == value)
+    if (cachedState.contains(option) && cachedState.value(option) == value)
         return;
-    cachedState.insert(property, value);
-    setMpvPropertyVariant(property, value);
+    cachedState.insert(option, value);
+    setMpvOptionVariant(option, value);
 }
 
-void MpvObject::setUncachedMpvProperty(const QString &property, const QVariant &value)
+void MpvObject::setUncachedMpvOption(const QString &option, const QVariant &value)
 {
-    setMpvPropertyVariant(property, value);
+    setMpvOptionVariant(option, value);
 }
 
 QVariant MpvObject::blockingMpvCommand(const QVariant &params)
@@ -749,7 +749,6 @@ QVariant MpvObject::blockingSetMpvPropertyVariant(QString name, const QVariant &
                                   : QVariant::fromValue(MpvErrorCode(v));
 }
 
-// REMOVEME: blockingSetMpvPropertyVariant should be used instead
 QVariant MpvObject::blockingSetMpvOptionVariant(QString name, const QVariant &value)
 {
     int v;
@@ -776,7 +775,6 @@ void MpvObject::setMpvPropertyVariant(QString name, const QVariant &value)
     emit ctrlSetPropertyVariant(name, value);
 }
 
-// REMOVEME: setMpvPropertyVariant should be used instead
 void MpvObject::setMpvOptionVariant(QString name, const QVariant &value)
 {
     if (debugMessages)
@@ -1367,7 +1365,7 @@ void MpvController::create(const OptionList &earlyOptions)
     // Certain things like encoding options and input server need to be
     // set _before_ mpv initialize.
     for (const MpvOption &option : earlyOptions)
-        setPropertyVariant(option.name, option.value);
+        setOptionVariant(option.name, option.value);
 
     if (mpv_initialize(mpv) < 0)
         throw std::runtime_error("could not initialize mpv context");
@@ -1479,6 +1477,15 @@ static QString getMpvErrorMessage(int errorCode) {
         case MPV_ERROR_INVALID_PARAMETER:
             errorMessage = "MPV_ERROR_INVALID_PARAMETER";
             break;
+        case MPV_ERROR_OPTION_NOT_FOUND:
+            errorMessage = "MPV_ERROR_OPTION_NOT_FOUND";
+            break;
+        case MPV_ERROR_OPTION_FORMAT:
+            errorMessage = "MPV_ERROR_OPTION_FORMAT";
+            break;
+        case MPV_ERROR_OPTION_ERROR:
+            errorMessage = "MPV_ERROR_OPTION_ERROR";
+            break;
         case MPV_ERROR_PROPERTY_NOT_FOUND:
             errorMessage = "MPV_ERROR_PROPERTY_NOT_FOUND";
             break;
@@ -1500,10 +1507,8 @@ static QString getMpvErrorMessage(int errorCode) {
     return errorMessage;
 }
 
-// REMOVEME: setPropertyVariant should be used instead
 int MpvController::setOptionVariant(QString name, const QVariant &value)
 {
-    Logger::log(logModule, "warn: setOptionVariant shouldn't be used");
     int errorCode = mpv::qt::set_option_variant(mpv, name, value);
     if (errorCode < 0)
         Logger::log(logModule,
@@ -1538,7 +1543,7 @@ QVariant MpvController::command(const QVariant &params)
 
 int MpvController::setPropertyVariant(const QString &name, const QVariant &value)
 {
-    int errorCode = mpv::qt::set_property(mpv, name, value);
+    int errorCode = mpv::qt::set_property_variant(mpv, name, value);
     if (errorCode < 0)
         Logger::log(logModule,
                     "warn: setPropertyVariant: " + name + " = " + value.toString() + " -> " + getMpvErrorMessage(errorCode));
