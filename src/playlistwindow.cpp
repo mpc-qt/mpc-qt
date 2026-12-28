@@ -36,6 +36,7 @@ PlaylistWindow::PlaylistWindow(QWidget *parent) :
     ui->searchHost->setVisible(false);
     ui->searchField->installEventFilter(this);
     ui->tabWidget->tabBar()->setAcceptDrops(true);
+    ui->tabWidget->installEventFilter(this);
     ui->tabWidget->tabBar()->installEventFilter(this);
 
     setupIconThemer();
@@ -335,6 +336,18 @@ bool PlaylistWindow::eventFilter(QObject *obj, QEvent *event)
                 selectPrevious();
             else
                 selectNext();
+            return true;
+        }
+    } else if (event->type() == QEvent::KeyPress) {
+        auto keyEvent = static_cast<QKeyEvent*>(event);
+        int count = ui->tabWidget->count();
+        int current = ui->tabWidget->currentIndex();
+        if (keyEvent->key() == Qt::Key_Tab && keyEvent->modifiers() == Qt::ControlModifier) {
+            ui->tabWidget->setCurrentIndex((current + 1) % count);
+            return true;
+        } else if (keyEvent->key() == Qt::Key_Backtab &&
+                   keyEvent->modifiers() == (Qt::ShiftModifier | Qt::ControlModifier)) {
+            ui->tabWidget->setCurrentIndex((current - 1 + count) % count);
             return true;
         }
     } else if (obj == ui->tabWidget->tabBar() && event->type() == QEvent::DragEnter) {
