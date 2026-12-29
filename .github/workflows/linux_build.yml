@@ -10,18 +10,23 @@ jobs:
   build:
     name: Build
     runs-on: ubuntu-26.04
+    # Executables built with the runner's own packages need a CPU with AVX2 (x86-64-v3)
+    container: ubuntu:26.04
 
     steps:
     - name: Install packages
       run: |
-        sudo apt-get update
-        sudo apt-get -y --no-install-recommends install \
+        apt-get update
+        apt-get -y --no-install-recommends install \
         build-essential \
+        ca-certificates \
         cmake \
+        git \
         libboost-stacktrace-dev \
         libgl-dev \
         libmpv-dev \
         linguist-qt6 \
+        ninja-build \
         qt6-tools-dev \
         qt6-base-dev \
         libqt6svg6-dev \
@@ -38,7 +43,9 @@ jobs:
             echo "FORCE_VERSION=-DMPCQT_VERSION=$( cat .github/actions/data/VERSION )" >> $GITHUB_ENV
         fi
     - name: cmake
-      run: cmake $FORCE_VERSION -DCMAKE_BUILD_TYPE=RelWithDebInfo -G Ninja -B build
+      run: |
+        git config --global --add safe.directory "$GITHUB_WORKSPACE"
+        cmake $FORCE_VERSION -DCMAKE_BUILD_TYPE=RelWithDebInfo -G Ninja -B build
     - name: Build
       run: cmake --build build
     - name: Save, strip and link symbols
