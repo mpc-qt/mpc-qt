@@ -9,6 +9,7 @@ endif()
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_compile_options(-Wall -Wextra -O2)
+add_compile_definitions(QT_NO_FOREACH)
 
 if(CMAKE_SYSTEM_NAME STREQUAL "FreeBSD")
     add_compile_definitions(BOOST_STACKTRACE_GNU_SOURCE_NOT_REQUIRED)

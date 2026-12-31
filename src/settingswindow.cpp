@@ -277,7 +277,7 @@ void Setting::fetchFromControl()
 QVariantMap SettingMap::toVMap()
 {
     QVariantMap m;
-    foreach (Setting s, *this)
+    for (const Setting &s : *this)
         m.insert(s.name, s.value);
     return m;
 }
@@ -546,7 +546,7 @@ SettingMap SettingsWindow::generateSettingMap(QWidget *root) const
             continue;
         }
         QObjectList children = item->children();
-        foreach(QObject *child, children) {
+        for (QObject *child : children) {
             if (child->inherits("QWidget") || child->inherits("QLayout"))
                 toParse.append(child);
         }

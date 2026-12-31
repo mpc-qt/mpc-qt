@@ -980,7 +980,7 @@ void MainWindow::setupPlaylist()
     connect(playlistWindow_, &PlaylistWindow::currentPlaylistHasItems,
             ui->play, &QPushButton::setEnabled);
     QList<QWidget *> playlistWidgets = playlistWindow_->findChildren<QWidget *>();
-    foreach(QWidget *w, playlistWidgets)
+    for (QWidget *w : playlistWidgets)
         w->setMouseTracking(true);
     playlistWindow_->setMouseTracking(true);
 }
@@ -1006,7 +1006,7 @@ void MainWindow::setupSizing()
 void MainWindow::setupBottomArea()
 {
     QList<QWidget *> bottomWidgets = ui->bottomArea->findChildren<QWidget *>();
-    foreach(QWidget *w, bottomWidgets)
+    for (QWidget *w : bottomWidgets)
         w->setMouseTracking(true);
     ui->bottomArea->setMouseTracking(true);
     subsMenu = new QMenu();
