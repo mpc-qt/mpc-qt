@@ -4981,7 +4981,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Replay Gain</source>
-        <translation type="unfinished">Återspela vinst</translation>
+        <translation>Replay Gain</translation>
     </message>
     <message>
         <source>Track</source>
