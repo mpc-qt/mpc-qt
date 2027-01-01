@@ -470,7 +470,7 @@ OpenGL-version: %2</translation>
     </message>
     <message>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Stäng</translation>
     </message>
 </context>
 <context>
@@ -770,7 +770,7 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>See&amp;k Bar</source>
-        <translation>See&amp;k Bar</translation>
+        <translation>Sökrad</translation>
     </message>
     <message>
         <source>Ctrl+1</source>
@@ -810,7 +810,7 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>Su&amp;bresync</source>
-        <translation>Su&amp;bresync</translation>
+        <translation>Synka om undertexter</translation>
     </message>
     <message>
         <source>Ctrl+6</source>
@@ -826,7 +826,7 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>Captu&amp;re</source>
-        <translation>Captu&amp;re</translation>
+        <translation>Infångning</translation>
     </message>
     <message>
         <source>Ctrl+8</source>
@@ -1026,7 +1026,7 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>&amp;Hibernate</source>
-        <translation>&amp; Hibernat</translation>
+        <translation>&amp;Dvala</translation>
     </message>
     <message>
         <source>Shut&amp;down</source>
@@ -1322,7 +1322,7 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>Paste</source>
-        <translation>Paste</translation>
+        <translation>Klistra in</translation>
     </message>
     <message>
         <source>Ctrl+Shift+V</source>
@@ -1650,11 +1650,11 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>Subtitles</source>
-        <translation>Översättning:</translation>
+        <translation>Undertexter</translation>
     </message>
     <message>
         <source>Mute</source>
-        <translation>Mute</translation>
+        <translation>Tysta</translation>
     </message>
     <message>
         <source>&amp;Add to Favorites</source>
@@ -1738,7 +1738,7 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>Title</source>
-        <translation>Title</translation>
+        <translation>Titel</translation>
     </message>
     <message>
         <source>&amp;Aspect ratio</source>
@@ -1994,7 +1994,7 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>Delay</source>
-        <translation>Delay</translation>
+        <translation>Fördröj</translation>
     </message>
     <message>
         <source>Yes</source>
@@ -2061,7 +2061,7 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>Wheel</source>
-        <translation>Wheel</translation>
+        <translation>Mushjul</translation>
     </message>
     <message>
         <source>Left</source>
@@ -2077,7 +2077,7 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>Back</source>
-        <translation>Back</translation>
+        <translation>Bakåt</translation>
     </message>
     <message>
         <source>Forward</source>
@@ -2085,7 +2085,7 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>Task</source>
-        <translation>Task</translation>
+        <translation>Uppgift</translation>
     </message>
     <message>
         <source>XButton4</source>
@@ -2189,15 +2189,15 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>Down</source>
-        <translation>Down</translation>
+        <translation>Ned</translation>
     </message>
     <message>
         <source>Up</source>
-        <translation>Up</translation>
+        <translation>Upp</translation>
     </message>
     <message>
         <source>Twice</source>
-        <translation>Twice</translation>
+        <translation>Dubbel</translation>
     </message>
 </context>
 <context>
@@ -2304,11 +2304,11 @@ Ingen åtgärd utförs.</translation>
     </message>
     <message>
         <source>Subtitles: on</source>
-        <translation>Översättning:</translation>
+        <translation>Undertexter: på</translation>
     </message>
     <message>
         <source>Subtitles: off</source>
-        <translation>Översatt av:</translation>
+        <translation>Undertexter: av</translation>
     </message>
     <message>
         <source>File moved to recycle bin: %1</source>
@@ -2334,7 +2334,7 @@ Ingen åtgärd utförs.</translation>
     <name>PlaylistWindow</name>
     <message>
         <source>P&amp;laylist</source>
-        <translation>P&amp;laylist</translation>
+        <translation>Spe&amp;llista</translation>
     </message>
     <message>
         <source>Search</source>
@@ -2504,7 +2504,7 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Queue</source>
-        <translation>Queue</translation>
+        <translation>Kö</translation>
     </message>
     <message>
         <source>Name</source>
@@ -2567,11 +2567,11 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Clip</source>
-        <translation>Clip</translation>
+        <translation>Klipp</translation>
     </message>
     <message>
         <source>Clip:</source>
-        <translation>Klippa:</translation>
+        <translation>Klipp:</translation>
     </message>
     <message>
         <source>Author:</source>
@@ -2595,7 +2595,7 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>MediaInfo</source>
-        <translation>MediaInfo</translation>
+        <translation>Mediainfo</translation>
     </message>
     <message>
         <source>&amp;Save</source>
@@ -2611,7 +2611,7 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Subtitles</source>
-        <translation>Översättning:</translation>
+        <translation>Undertexter</translation>
     </message>
     <message>
         <source>General</source>
@@ -2658,19 +2658,19 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Light</source>
-        <translation>Light</translation>
+        <translation>Ljus</translation>
     </message>
     <message>
         <source>Midlight</source>
-        <translation>Mittljus</translation>
+        <translation>Mellanljus</translation>
     </message>
     <message>
         <source>Dark</source>
-        <translation>Dark</translation>
+        <translation>Mörk</translation>
     </message>
     <message>
         <source>Mid</source>
-        <translation>Mid</translation>
+        <translation>Mellan</translation>
     </message>
     <message>
         <source>Text</source>
@@ -2678,7 +2678,7 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Bright text</source>
-        <translation>Ljustext</translation>
+        <translation>Ljus text</translation>
     </message>
     <message>
         <source>Button text</source>
@@ -2686,7 +2686,7 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Base</source>
-        <translation>Base</translation>
+        <translation>Bas</translation>
     </message>
     <message>
         <source>Window</source>
@@ -2698,7 +2698,7 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Highlight</source>
-        <translation>Färgläggning</translation>
+        <translation>Markering</translation>
     </message>
     <message>
         <source>Highlighted text</source>
@@ -2706,7 +2706,7 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Link</source>
-        <translation>Link</translation>
+        <translation>Länk</translation>
     </message>
     <message>
         <source>Link (visited)</source>
@@ -2714,7 +2714,7 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Base (alternate)</source>
-        <translation>Bas (förändrat)</translation>
+        <translation>Bas (alternerande)</translation>
     </message>
     <message>
         <source>No role</source>
@@ -2776,11 +2776,11 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Keys</source>
-        <translation>Keys</translation>
+        <translation>Tangenter</translation>
     </message>
     <message>
         <source>Logo</source>
-        <translation>Logo</translation>
+        <translation>Logga</translation>
     </message>
     <message>
         <source>Interface</source>
@@ -2796,7 +2796,7 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Shaders</source>
-        <translation>Skuggor</translation>
+        <translation>Shaders</translation>
     </message>
     <message>
         <source>Fullscreen</source>
@@ -2804,11 +2804,11 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Sync</source>
-        <translation>Sync</translation>
+        <translation>Synk</translation>
     </message>
     <message>
         <source>Hw. Decoding</source>
-        <translation>Hw. Avgörande</translation>
+        <translation>Hårdvaruavkodning</translation>
     </message>
     <message>
         <source>Playlist</source>
@@ -2816,7 +2816,7 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Subtitles</source>
-        <translation>Översättning:</translation>
+        <translation>Undertexter</translation>
     </message>
     <message>
         <source>Default Style</source>
@@ -2836,7 +2836,7 @@ Vill du ersätta den?</translation>
     </message>
     <message>
         <source>Tweaks</source>
-        <translation>Tweaks</translation>
+        <translation>Justeringar</translation>
     </message>
     <message>
         <source>Logging</source>
@@ -2868,11 +2868,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Other</source>
-        <translation>Other</translation>
+        <translation>Annat</translation>
     </message>
     <message>
         <source>Tray icon</source>
-        <translation>Ikon för fack</translation>
+        <translation>Systemfältsikon</translation>
     </message>
     <message>
         <source>Show OSD</source>
@@ -2880,7 +2880,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Limit window proportions on resize</source>
-        <translation>Begränsa fönsterstorlekens proportioner</translation>
+        <translation>Bevara fönsterproportioner vid storleksändring</translation>
     </message>
     <message>
         <source>Disable &quot;Open Disc&quot; menu</source>
@@ -2888,19 +2888,19 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Disable screensaver while playing</source>
-        <translation>Inaktivera skärmsläckare när du spelar</translation>
+        <translation>Inaktivera skärmsläckare vid uppspelning</translation>
     </message>
     <message>
         <source>Title bar</source>
-        <translation>Avdelningsrad</translation>
+        <translation>Namnlist</translation>
     </message>
     <message>
         <source>Disp&amp;lay full path</source>
-        <translation>Disp&amp;lay full sökväg</translation>
+        <translation>Visa hela sökvägen</translation>
     </message>
     <message>
         <source>File &amp;name only</source>
-        <translation>&amp;Bara filnamn</translation>
+        <translation>&amp;Endast filnamn</translation>
     </message>
     <message>
         <source>Don&apos;t prefi&amp;x anything</source>
@@ -2912,7 +2912,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>History</source>
-        <translation>Bakgrund</translation>
+        <translation>Historik</translation>
     </message>
     <message>
         <source>Keep history of recently opened files</source>
@@ -2920,7 +2920,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Remember last selected playlist</source>
-        <translation>Kom ihåg den senast markerade spellistan</translation>
+        <translation>Kom ihåg den senast valda spellistan</translation>
     </message>
     <message>
         <source>Remember last window geometry</source>
@@ -2948,11 +2948,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>All</source>
-        <translation>All</translation>
+        <translation>Alla</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://github.com/mpc-qt/mpc-qt/blob/master/DOCS/ipc.md&quot;&gt;JSON IPC&lt;/a&gt; available at %1</source>
-        <translation>&lt;a href=&quot;https://github.com/mpc-qt/mpc-qt/blob/master/DOCS/ipc.md&quot;&gt;JSON IPC&lt;/a&gt; tillgänglig på%1</translation>
+        <translation>&lt;a href=&quot;https://github.com/mpc-qt/mpc-qt/blob/master/DOCS/ipc.md&quot;&gt;JSON IPC&lt;/a&gt; tillgänglig på %1</translation>
     </message>
     <message>
         <source>MPRIS</source>
@@ -2960,15 +2960,15 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Reset</source>
-        <translation>Reset</translation>
+        <translation>Återställ</translation>
     </message>
     <message>
         <source>E&amp;xternal</source>
-        <translation>E&amp;xternal</translation>
+        <translation>E&amp;xtern</translation>
     </message>
     <message>
         <source>Interna&amp;l</source>
-        <translation>&amp;Interna och l</translation>
+        <translation>&amp;Intern</translation>
     </message>
     <message>
         <source>Browse...</source>
@@ -2976,7 +2976,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Blank</source>
-        <translation>Blank</translation>
+        <translation>Tom</translation>
     </message>
     <message>
         <source>Color film stock</source>
@@ -2992,11 +2992,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Multi purpose vehicle</source>
-        <translation>Flerfunktionsfordon</translation>
+        <translation>MPV</translation>
     </message>
     <message>
         <source>Icons</source>
-        <translation>Icons</translation>
+        <translation>Ikoner</translation>
     </message>
     <message>
         <source>Theme</source>
@@ -3008,7 +3008,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Custom</source>
-        <translation>Anpassad</translation>
+        <translation>Anpassade</translation>
     </message>
     <message>
         <source>System (Linux only)</source>
@@ -3016,7 +3016,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Folder (e.g. ~/Pictures/MyIcons/mpc-qt/leet)</source>
-        <translation>Katalog (t.ex. ~/Bilder/MyIcons/mpc-qt/leat)</translation>
+        <translation>Katalog (t.ex. ~/Bilder/MyIcons/mpc-qt/leet)</translation>
     </message>
     <message>
         <source>See &lt;a href=&quot;https://github.com/mpc-qt/mpc-qt/tree/master/images/theme/black&quot;&gt;source repo&lt;/a&gt; for icon names.</source>
@@ -3024,7 +3024,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Fallback</source>
-        <translation>Tillbaka</translation>
+        <translation>Reserv</translation>
     </message>
     <message>
         <source>Black (for white palette)</source>
@@ -3084,7 +3084,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Center window when zooming</source>
-        <translation>Mittfönster vid zoomning</translation>
+        <translation>Centrera fönster vid zoomning</translation>
     </message>
     <message>
         <source>Auto zoom</source>
@@ -3096,19 +3096,19 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Autofit (Larger Only)</source>
-        <translation>Autofit (endast Larger)</translation>
+        <translation>Passa automatiskt (endast större)</translation>
     </message>
     <message>
         <source>Autofit (Smaller Only)</source>
-        <translation>Autofit (endast ljuddämpare)</translation>
+        <translation>Passa automatiskt (endast mindre)</translation>
     </message>
     <message>
         <source>Auto fit factor</source>
-        <translation>Faktor för automatisk anpassning</translation>
+        <translation>Faktor för automatisk passning</translation>
     </message>
     <message>
         <source>Autofitting in tiling window managers requires that the window be in floating mode.</source>
-        <translation>Automatisk montering i fönsterhanterare kräver att fönstret är i flytande läge.</translation>
+        <translation>Automatisk passning med fönsterhanterare kräver att fönstret är i flytande läge.</translation>
     </message>
     <message>
         <source>Volume</source>
@@ -3116,7 +3116,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Use Qt&apos;s inbuilt fusion style</source>
-        <translation>Använd Qts inbyggda fusionsstil</translation>
+        <translation>Använd Qt:s inbyggda stil Fusion</translation>
     </message>
     <message>
         <source>Balance</source>
@@ -3128,7 +3128,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Mouse hiding</source>
-        <translation>Musen gömmer sig</translation>
+        <translation>Dölj musen</translation>
     </message>
     <message>
         <source>Windowed</source>
@@ -3148,7 +3148,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Framebuffer</source>
-        <translation>Frambuffer</translation>
+        <translation>Rambuffer</translation>
     </message>
     <message>
         <source>8 bits</source>
@@ -3168,11 +3168,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>16 bits float</source>
-        <translation>16 bitars flytförmåga</translation>
+        <translation>16.bitars flyttal</translation>
     </message>
     <message>
         <source>32 bits float</source>
-        <translation>32 bitars flytförmåga</translation>
+        <translation>32-bitars flyttal</translation>
     </message>
     <message>
         <source>Alpha channel</source>
@@ -3180,7 +3180,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Alpha</source>
-        <translation>Alpha</translation>
+        <translation>Alfa</translation>
     </message>
     <message>
         <source>Blend on black</source>
@@ -3208,15 +3208,15 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Plain</source>
-        <translation>Plain</translation>
+        <translation>Enkel</translation>
     </message>
     <message>
         <source>Low</source>
-        <translation>Low</translation>
+        <translation>Låg</translation>
     </message>
     <message>
         <source>High</source>
-        <translation>High</translation>
+        <translation>Hög</translation>
     </message>
     <message>
         <source>Highest</source>
@@ -3224,11 +3224,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Placebo</source>
-        <translation>Platsbo</translation>
+        <translation>Placebo</translation>
     </message>
     <message>
         <source>Load</source>
-        <translation>Load</translation>
+        <translation>Ladda</translation>
     </message>
     <message>
         <source>Dither</source>
@@ -3236,15 +3236,15 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Dithering</source>
-        <translation>Nedsmutsning</translation>
+        <translation>Dithering</translation>
     </message>
     <message>
         <source>Depth</source>
-        <translation>Depth</translation>
+        <translation>Djup</translation>
     </message>
     <message>
         <source>Type</source>
-        <translation>Type</translation>
+        <translation>Typ</translation>
     </message>
     <message>
         <source>Fruit</source>
@@ -3260,19 +3260,19 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Size</source>
-        <translation>Size</translation>
+        <translation>Storlek</translation>
     </message>
     <message>
         <source>Often, LCDs perform dithering on their own, which conflicts with OpenGL&apos;s output and can lead to ugly output.  In which case you should lower the dither depth.</source>
-        <translation>LCD-skärmar utför ofta egen färgdithering, vilket kan krocka med OpenGL:s utdata och ge fula bildresultat. Sänk då ditheringdjupet.</translation>
+        <translation>LCD-skärmar utför ofta egen färgdithering, vilket kan stå i konflikt med OpenGL:s utmatning och ge fula bildresultat. I detta fall bör du sänka ditherdjupet.</translation>
     </message>
     <message>
         <source>Temporal dithering</source>
-        <translation>Temporär förtöjning</translation>
+        <translation>Tidsdithering</translation>
     </message>
     <message>
         <source>Period</source>
-        <translation>Period som ska tillämpas</translation>
+        <translation>Period</translation>
     </message>
     <message>
         <source>This can lead to flicker on LCD displays, since these  have a high reaction time.</source>
@@ -3308,7 +3308,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Scale</source>
-        <translation>Scale</translation>
+        <translation>Skala</translation>
     </message>
     <message>
         <source>Scaler</source>
@@ -3320,7 +3320,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Anti-ring</source>
-        <translation>Anti-ringmedel</translation>
+        <translation>Anti-ring</translation>
     </message>
     <message>
         <source>Blur</source>
@@ -3336,7 +3336,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Triangle</source>
-        <translation>Triangeln</translation>
+        <translation>Triangel</translation>
     </message>
     <message>
         <source>Bartlett</source>
@@ -3348,7 +3348,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Hamming</source>
-        <translation>Upphängning</translation>
+        <translation>Hamming</translation>
     </message>
     <message>
         <source>Quadric</source>
@@ -3360,15 +3360,15 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Kaiser</source>
-        <translation>Kejsare</translation>
+        <translation>Kaiser</translation>
     </message>
     <message>
         <source>Blackman</source>
-        <translation>Svart man</translation>
+        <translation>Blackman</translation>
     </message>
     <message>
         <source>Gaussian</source>
-        <translation>Gaussiska</translation>
+        <translation>Gaussisk</translation>
     </message>
     <message>
         <source>Sinc</source>
@@ -3380,7 +3380,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Sphinx</source>
-        <translation>Sfinx</translation>
+        <translation>Sphinx</translation>
     </message>
     <message>
         <source>Clamp</source>
@@ -3388,11 +3388,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Radius</source>
-        <translation>Radius</translation>
+        <translation>Radie</translation>
     </message>
     <message>
         <source>Bilinear</source>
-        <translation>Tvålinjära</translation>
+        <translation>Bilinjär</translation>
     </message>
     <message>
         <source>Bicubic_fast</source>
@@ -3424,11 +3424,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Ewa lanczos</source>
-        <translation>I bilaga I till förordning (EG) nr 1333/2008 ska punkt 1 ersättas med följande:</translation>
+        <translation>Ewa lanczos</translation>
     </message>
     <message>
         <source>Ewa hanning</source>
-        <translation>Ewa Hanning</translation>
+        <translation>Ewa hanning</translation>
     </message>
     <message>
         <source>Ewa ginseng</source>
@@ -3488,11 +3488,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Unset</source>
-        <translation>Unset</translation>
+        <translation>Ej satt</translation>
     </message>
     <message>
         <source>Color</source>
-        <translation>Color</translation>
+        <translation>Färg</translation>
     </message>
     <message>
         <source>Temporal</source>
@@ -3580,7 +3580,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>ProPhoto</source>
-        <translation>Profoto</translation>
+        <translation>ProPhoto</translation>
     </message>
     <message>
         <source>CIE1931</source>
@@ -3588,7 +3588,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>DCI-P3</source>
-        <translation>Det ska vara en del av den tekniska dokumentation som avses i punkt 1 i denna bilaga.</translation>
+        <translation>DCI-P3</translation>
     </message>
     <message>
         <source>Target TRC</source>
@@ -3628,15 +3628,15 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Sony S-Log1</source>
-        <translation>Sony S-log1</translation>
+        <translation>Sony S-Log1</translation>
     </message>
     <message>
         <source>Sony S-Log2</source>
-        <translation>Sony S-log2</translation>
+        <translation>Sony S-Log2</translation>
     </message>
     <message>
         <source>HDR Tone mapping</source>
-        <translation>HDR- tonkartläggning</translation>
+        <translation>HDR-tonmappning</translation>
     </message>
     <message>
         <source>Clip</source>
@@ -3680,7 +3680,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Audio Renderer</source>
-        <translation>Ljudåtergivning</translation>
+        <translation>Ljudrenderare</translation>
     </message>
     <message>
         <source>Device</source>
@@ -3740,11 +3740,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Fixes</source>
-        <translation>Fixes</translation>
+        <translation>Fixar</translation>
     </message>
     <message>
         <source>Latency hacks</source>
-        <translation>Hackning av latens</translation>
+        <translation>Latensfixar</translation>
     </message>
     <message>
         <source>Alsa</source>
@@ -3816,7 +3816,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Save</source>
-        <translation>Save</translation>
+        <translation>Spara</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -4153,19 +4153,19 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Path</source>
-        <translation>Path</translation>
+        <translation>Sökväg</translation>
     </message>
     <message>
         <source>Match</source>
-        <translation>Match</translation>
+        <translation>Matcha</translation>
     </message>
     <message>
         <source>Exact</source>
-        <translation>Exact</translation>
+        <translation>Exakt</translation>
     </message>
     <message>
         <source>Fuzzy</source>
-        <translation>Fuzzy</translation>
+        <translation>Luddigt</translation>
     </message>
     <message>
         <source>Online database</source>
@@ -4173,7 +4173,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Base url of the online subtitle database:</source>
-        <translation>Bas url för undertextdatabasen online:</translation>
+        <translation>Bas-URL för undertextdatabasen online:</translation>
     </message>
     <message>
         <source>https://</source>
@@ -4185,7 +4185,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Directories</source>
-        <translation>Direktörer</translation>
+        <translation>Kataloger</translation>
     </message>
     <message>
         <source>Screenshot</source>
@@ -4209,7 +4209,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>qrc:/text/encodeFormat.html</source>
-        <translation>qrc:/text/kodFormat.html</translation>
+        <translation>qrc:/text/encodeFormat.html</translation>
     </message>
     <message>
         <source>Save with high bit depth</source>
@@ -4249,11 +4249,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Hardsub</source>
-        <translation>Hård underrede</translation>
+        <translation>Bränn in undertexter</translation>
     </message>
     <message>
         <source>Filesi&amp;ze</source>
-        <translation>&amp;Filesi och ze</translation>
+        <translation>Filstorlek</translation>
     </message>
     <message>
         <source>MB</source>
@@ -4261,11 +4261,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Bitrate</source>
-        <translation>Bitrat</translation>
+        <translation>Bithastighet</translation>
     </message>
     <message>
         <source>kBits</source>
-        <translation>kBits</translation>
+        <translation>kBit</translation>
     </message>
     <message>
         <source>crf</source>
@@ -4693,7 +4693,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Warn</source>
-        <translation>Warn</translation>
+        <translation>Varna</translation>
     </message>
     <message>
         <source>Send mouse events to mpv</source>
@@ -4701,7 +4701,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Send key events to mpv</source>
-        <translation>Skicka viktiga händelser till mpv</translation>
+        <translation>Skicka tangenthändelser till mpv</translation>
     </message>
     <message>
         <source>Remember file position</source>
@@ -4789,7 +4789,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Allows dark theme support on Windows</source>
-        <translation>Tillåter stöd för mörkt tema på Windows</translation>
+        <translation>Medger stöd för mörkt tema på Windows</translation>
     </message>
     <message>
         <source>Audio balance</source>
@@ -4821,19 +4821,19 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>150%</source>
-        <translation>I enlighet med artikel 2 i förordning (EU) nr 1307/2013 ska kommissionen i enlighet med artikel 2 i förordning (EU) nr 1307/2013 lämna följande uppgifter:</translation>
+        <translation>150%</translation>
     </message>
     <message>
         <source>200%</source>
-        <translation>I enlighet med artikel 21 i förordning (EU) nr 1307/2013 ska kommissionen, i enlighet med artikel 21 i förordning (EU) nr 1307/2013, anta en genomförandeakt för att se till att de åtgärder som föreskrivs i denna förordning efterlevs.</translation>
+        <translation>200%</translation>
     </message>
     <message>
         <source>300%</source>
-        <translation>I enlighet med artikel 2 i förordning (EU) nr 1307/2013 ska kommissionen i enlighet med artikel 5 i förordning (EU) nr 1307/2013 anta genomförandeakter i enlighet med artikel 6 i förordning (EU) nr 1307/2013.</translation>
+        <translation>300%</translation>
     </message>
     <message>
         <source>400%</source>
-        <translation>400 %</translation>
+        <translation>400%</translation>
     </message>
     <message>
         <source>Remove subtitles additions for the deaf or hard-of-hearing (SDH)</source>
@@ -4857,11 +4857,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Seek to keyframe when hardware decoding is unavailable</source>
-        <translation>Sök efter tangentram när avkodning av maskinvara inte är tillgänglig</translation>
+        <translation>Sök till nyckelruta när avkodning av maskinvara inte är tillgänglig</translation>
     </message>
     <message>
         <source>Prioritize seeking speed over accuracy</source>
-        <translation>Prioritera sökande hastighet över noggrannhet</translation>
+        <translation>Prioritera sökhastighet över noggrannhet</translation>
     </message>
     <message>
         <source>Shadow</source>
@@ -4901,11 +4901,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Border and background style</source>
-        <translation>Gräns- och bakgrundsstil</translation>
+        <translation>Kant- och bakgrundsstil</translation>
     </message>
     <message>
         <source>Translucid background box</source>
-        <translation>Translucid bakgrundslåda</translation>
+        <translation>Genomskinlig bakgrundsruta</translation>
     </message>
     <message>
         <source>Show video preview (restart required)</source>
@@ -4933,7 +4933,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Speed</source>
-        <translation>Speed</translation>
+        <translation>Hastighet</translation>
     </message>
     <message>
         <source>Others</source>
@@ -4961,7 +4961,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Icons have to use the same names as in the &lt;a href=&quot;https://github.com/mpc-qt/mpc-qt/tree/master/res/images/theme/black&quot;&gt;repository&lt;/a&gt;.</source>
-        <translation>Ikoner måste använda samma namn som i &lt;a href=&quot;https://github.com/mpc-qt/mpc-qt/tree/master/res/images/theme/black&quot;&gt;arkiv&lt;/a&gt;.</translation>
+        <translation>Ikoner måste använda samma namn som i &lt;a href=&quot;https://github.com/mpc-qt/mpc-qt/tree/master/res/images/theme/black&quot;&gt;förrådet&lt;/a&gt;.</translation>
     </message>
     <message>
         <source>Use English for the interface</source>
@@ -4981,11 +4981,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Replay Gain</source>
-        <translation>Återspela vinst</translation>
+        <translation type="unfinished">Återspela vinst</translation>
     </message>
     <message>
         <source>Track</source>
-        <translation>Track</translation>
+        <translation>Spår</translation>
     </message>
     <message>
         <source>Album</source>
@@ -5009,7 +5009,7 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>A&amp;pplication name only</source>
-        <translation>Endast A &amp; Pplikationsnamn</translation>
+        <translation>Endast a&amp;pplikationsnamn</translation>
     </message>
     <message>
         <source>Loop back to first/last file in folder if needed</source>
@@ -5025,11 +5025,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Minimize to tray</source>
-        <translation>Minimera till bricka</translation>
+        <translation>Minimera till systemfält</translation>
     </message>
     <message>
         <source>Close to tray</source>
-        <translation>Nära till brickan</translation>
+        <translation>Stäng till systemfält</translation>
     </message>
     <message>
         <source>Maximum video resolution:</source>
@@ -5108,11 +5108,11 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>Played: %1</source>
-        <translation>Spelat:%1</translation>
+        <translation>Spelat: %1</translation>
     </message>
     <message>
         <source>Remaining: %1</source>
-        <translation>Återstående:%1</translation>
+        <translation>Återstående: %1</translation>
     </message>
 </context>
 <context>
@@ -5147,19 +5147,19 @@ uppspelad mediefil</translation>
     </message>
     <message>
         <source>&amp;Go!</source>
-        <translation>&amp;Kör!</translation>
+        <translation>&amp;Gå!</translation>
     </message>
     <message>
         <source>Thu&amp;mbnail</source>
-        <translation>&amp;Förmånsbestämda pensionsplaner</translation>
+        <translation>Tumnagel</translation>
     </message>
     <message>
         <source>&amp;Quality</source>
-        <translation>&amp; Kvalitet</translation>
+        <translation>&amp;Kvalitet</translation>
     </message>
     <message>
         <source>&amp;Columns</source>
-        <translation>&amp; Kolumner</translation>
+        <translation>&amp;Kolumner</translation>
     </message>
     <message>
         <source>Save Thumbnails</source>
