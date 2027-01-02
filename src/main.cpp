@@ -1758,7 +1758,7 @@ void Flow::manager_startedPlayingFile(QUrl url)
     double position = 0;
     if (rememberFilePosition) {
         // Check if there's a position saved in recents for this file
-        foreach (TrackInfo track, recentFiles) {
+        for (const TrackInfo &track : recentFiles) {
             if (track.url == url && track.length >= rememberFilePositionThreshold) {
                 position = track.position;
                 playbackManager->restoreVideoTrack(track.videoTrack);

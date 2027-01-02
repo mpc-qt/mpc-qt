@@ -62,10 +62,10 @@ DeviceManagerUnix::DeviceManagerUnix(QObject *parent)
                    this, SLOT(dbus_interfaceRemoved(QDBusObjectPath,QStringList)));
 
     // Populate our data fields
-    foreach (QString drive, drives()) {
+    for (const QString &drive : drives()) {
         addDrive(drive);
     }
-    foreach (QString block, blockDevices()) {
+    for (const QString &block : blockDevices()) {
         addBlock(block);
     }
 }

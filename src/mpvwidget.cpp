@@ -1409,7 +1409,7 @@ int MpvController::observeProperties(const MpvController::PropertyList &properti
                                       const QSet<QString> &throttled)
 {
     int rval = 0;
-    foreach (const MpvProperty &item, properties)
+    for (const MpvProperty &item : properties)
         rval  = std::min(rval, mpv_observe_property(mpv, item.userData, item.name.toUtf8().data(), item.format));
     throttledProperties.unite(throttled);
     return rval;
@@ -1418,7 +1418,7 @@ int MpvController::observeProperties(const MpvController::PropertyList &properti
 int MpvController::unobservePropertiesById(const QSet<uint64_t> &ids)
 {
     int rval = 0;
-    foreach (uint64_t id, ids)
+    for (const uint64_t &id : ids)
         rval = std::min(rval, mpv_unobserve_property(mpv, id));
     return rval;
 }
