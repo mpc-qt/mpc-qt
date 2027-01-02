@@ -1984,6 +1984,10 @@ Aucune action ne sera déclenchée.</translation>
         <source>Res&amp;tore Playlist</source>
         <translation>Restaurer la liste</translation>
     </message>
+    <message>
+        <source>F</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>MouseState</name>

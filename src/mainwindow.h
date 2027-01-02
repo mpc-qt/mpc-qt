@@ -69,6 +69,7 @@ protected:
     void wheelEvent(QWheelEvent *event);
     void dragEnterEvent(QDragEnterEvent *event);
     void dropEvent(QDropEvent *event);
+    void keyPressEvent(QKeyEvent *event) override;
 
 private:
     bool mouseStateEvent(const MouseState &state);
@@ -143,6 +144,7 @@ signals:
     void dvdbdOpened(QUrl what);
     void streamOpened(QUrl what);
     void recentOpened(TrackInfo info);
+    void favoriteOpened(TrackInfo info);
     void recentClear();
     void takeImage(Helpers::ScreenshotRender render);
     void takeImageAutomatically(Helpers::ScreenshotRender render);
@@ -320,6 +322,7 @@ public slots:
     void setAudioBitrate(double bitrate);
     void setVideoBitrate(double bitrate);
     void setIsVideo(bool isVideo);
+    void resetVideoRotation();
     void setVideoPreviewItem(QUrl itemUrl);
     void setWindowShouldBeRaised(bool yes);
     void logWindowClosed();
@@ -465,7 +468,7 @@ private slots:
 
     void on_actionPlayVolumeUp_triggered();
     void on_actionPlayVolumeDown_triggered();
-    void on_actionPlayVolumeMute_toggled(bool checked);
+    void on_actionPlayVolumeMute_triggered(bool checked);
 
     void on_actionPlayAfterOnceExit_triggered();
     void on_actionPlayAfterOnceStandby_triggered();

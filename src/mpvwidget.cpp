@@ -54,6 +54,7 @@ MpvObject::PropertyDispatchMap MpvObject::propertyDispatch = {
     HANDLE_PROP("chapter", self_chapterChanged, toDouble, 0.0),
     HANDLE_PROP("chapter-metadata/title", chapterTitleChanged, toString, QString()),
     HANDLE_PROP("chapter-list", chaptersChanged, toList, QVariantList()),
+    HANDLE_PROP("aid", selectedAudioTrackChanged, toString, QString()),
     HANDLE_PROP("track-list", tracksChanged, toList, QVariantList()),
     HANDLE_PROP("estimated-vf-fps", fpsChanged, toDouble, 0.0),
     HANDLE_PROP("avsync", avsyncChanged, toDouble, 0.0),
@@ -170,6 +171,7 @@ MpvObject::MpvObject(QObject *owner, const QString &clientName) : QObject(owner)
         { "media-title", 0, MPV_FORMAT_STRING },
         { "chapter", 0, MPV_FORMAT_DOUBLE },
         { "chapter-metadata/title", 0, MPV_FORMAT_STRING },
+        { "aid", 0, MPV_FORMAT_STRING },
         { "track-list", 0, MPV_FORMAT_NODE },
         { "chapter-list", 0, MPV_FORMAT_NODE },
         { "duration", 0, MPV_FORMAT_DOUBLE },
@@ -488,7 +490,7 @@ QString MpvObject::formatFiltersList(const QList<QPair<QString, QString>> &filte
 
 void MpvObject::setSubFile(QString filename)
 {
-    emit ctrlSetPropertyVariant("sub-files", filename);
+    emit ctrlSetOptionVariant("sub-files", filename);
 }
 
 void MpvObject::addSubFile(QString filename)
@@ -640,7 +642,7 @@ void MpvObject::setLoopPoints(double first, double end)
 void MpvObject::setAudioTrack(int64_t id)
 {
     if (id == -1)
-        setMpvPropertyVariant("aid", 1);
+        setMpvPropertyVariant("aid", "auto");
     else
         setMpvPropertyVariant("aid", qlonglong(id));
     emit audioTrackSet(id);
@@ -648,14 +650,14 @@ void MpvObject::setAudioTrack(int64_t id)
 
 void MpvObject::setSubtitleTrack(int64_t id)
 {
-    setMpvPropertyVariant("sid", qlonglong(id));
+    setMpvPropertyVariant("sid", id == 0 ? "no" : QString::number(qlonglong(id)));
     emit subtitleTrackSet(id);
 }
 
 void MpvObject::setVideoTrack(int64_t id)
 {
     if (id == -1)
-        setMpvPropertyVariant("vid", 1);
+        setMpvPropertyVariant("vid", "auto");
     else
         setMpvPropertyVariant("vid", qlonglong(id));
     emit videoTrackSet(id);
@@ -715,17 +717,17 @@ bool MpvObject::clientDebuggingMessages()
     return debugMessages;
 }
 
-void MpvObject::setCachedMpvProperty(const QString &property, const QVariant &value)
+void MpvObject::setCachedMpvOption(const QString &option, const QVariant &value)
 {
-    if (cachedState.contains(property) && cachedState.value(property) == value)
+    if (cachedState.contains(option) && cachedState.value(option) == value)
         return;
-    cachedState.insert(property, value);
-    setMpvPropertyVariant(property, value);
+    cachedState.insert(option, value);
+    setMpvOptionVariant(option, value);
 }
 
-void MpvObject::setUncachedMpvProperty(const QString &property, const QVariant &value)
+void MpvObject::setUncachedMpvOption(const QString &option, const QVariant &value)
 {
-    setMpvPropertyVariant(property, value);
+    setMpvOptionVariant(option, value);
 }
 
 QVariant MpvObject::blockingMpvCommand(const QVariant &params)
@@ -747,7 +749,6 @@ QVariant MpvObject::blockingSetMpvPropertyVariant(QString name, const QVariant &
                                   : QVariant::fromValue(MpvErrorCode(v));
 }
 
-// REMOVEME: blockingSetMpvPropertyVariant should be used instead
 QVariant MpvObject::blockingSetMpvOptionVariant(QString name, const QVariant &value)
 {
     int v;
@@ -774,7 +775,6 @@ void MpvObject::setMpvPropertyVariant(QString name, const QVariant &value)
     emit ctrlSetPropertyVariant(name, value);
 }
 
-// REMOVEME: setMpvPropertyVariant should be used instead
 void MpvObject::setMpvOptionVariant(QString name, const QVariant &value)
 {
     if (debugMessages)
@@ -1179,6 +1179,8 @@ void MpvGlWidget::initializeGL()
         Logger::log(logModule, "unknown display mode (eglfs et al)");
     }
 
+    glFunctions = context()->functions();
+
     render = ctrl->createRenderContext(params);
     mpv_render_context_set_update_callback(render, MpvGlWidget::render_update, this);
 }
@@ -1200,6 +1202,9 @@ void MpvGlWidget::paintGL()
         { MPV_RENDER_PARAM_FLIP_Y, &yes },
         { MPV_RENDER_PARAM_INVALID, nullptr }
     };
+    // Clear stale OpenGL error before mpv render pass
+    if (glFunctions)
+        glFunctions->glGetError();
     mpv_render_context_render(render, params);
 }
 
@@ -1360,7 +1365,7 @@ void MpvController::create(const OptionList &earlyOptions)
     // Certain things like encoding options and input server need to be
     // set _before_ mpv initialize.
     for (const MpvOption &option : earlyOptions)
-        setPropertyVariant(option.name, option.value);
+        setOptionVariant(option.name, option.value);
 
     if (mpv_initialize(mpv) < 0)
         throw std::runtime_error("could not initialize mpv context");
@@ -1472,6 +1477,15 @@ static QString getMpvErrorMessage(int errorCode) {
         case MPV_ERROR_INVALID_PARAMETER:
             errorMessage = "MPV_ERROR_INVALID_PARAMETER";
             break;
+        case MPV_ERROR_OPTION_NOT_FOUND:
+            errorMessage = "MPV_ERROR_OPTION_NOT_FOUND";
+            break;
+        case MPV_ERROR_OPTION_FORMAT:
+            errorMessage = "MPV_ERROR_OPTION_FORMAT";
+            break;
+        case MPV_ERROR_OPTION_ERROR:
+            errorMessage = "MPV_ERROR_OPTION_ERROR";
+            break;
         case MPV_ERROR_PROPERTY_NOT_FOUND:
             errorMessage = "MPV_ERROR_PROPERTY_NOT_FOUND";
             break;
@@ -1493,10 +1507,8 @@ static QString getMpvErrorMessage(int errorCode) {
     return errorMessage;
 }
 
-// REMOVEME: setPropertyVariant should be used instead
 int MpvController::setOptionVariant(QString name, const QVariant &value)
 {
-    Logger::log(logModule, "warn: setOptionVariant shouldn't be used");
     int errorCode = mpv::qt::set_option_variant(mpv, name, value);
     if (errorCode < 0)
         Logger::log(logModule,
@@ -1531,7 +1543,7 @@ QVariant MpvController::command(const QVariant &params)
 
 int MpvController::setPropertyVariant(const QString &name, const QVariant &value)
 {
-    int errorCode = mpv::qt::set_property(mpv, name, value);
+    int errorCode = mpv::qt::set_property_variant(mpv, name, value);
     if (errorCode < 0)
         Logger::log(logModule,
                     "warn: setPropertyVariant: " + name + " = " + value.toString() + " -> " + getMpvErrorMessage(errorCode));

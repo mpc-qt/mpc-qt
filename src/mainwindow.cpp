@@ -646,6 +646,16 @@ void MainWindow::dropEvent(QDropEvent *event)
     emit severalFilesOpened(event->mimeData()->urls(), true);
 }
 
+void MainWindow::keyPressEvent(QKeyEvent *event)
+{
+    if ((event->key() == Qt::Key_Return && event->modifiers() == Qt::AltModifier) ||
+        (event->key() == Qt::Key_F11 && !event->modifiers())) {
+        ui->actionViewFullscreen->toggle();
+    } else {
+        QWidget::keyPressEvent(event);
+    }
+}
+
 bool MainWindow::mouseStateEvent(const MouseState &state)
 {
     MouseStateMap &mouseMap = fullscreenMode_ ? mouseMapFullscreen
@@ -1076,10 +1086,10 @@ void MainWindow::connectButtonsToActions()
     connect(ui->loopB, &QPushButton::clicked,
             ui->actionPlayLoopEnd, &QAction::triggered);
 
-    connect(ui->subs, &QPushButton::toggled, this,
+    connect(ui->subs, &QPushButton::clicked, this,
             [this](bool checked) { on_actionPlaySubtitlesEnabled_triggered(!checked); });
-    connect(ui->mute, &QPushButton::toggled,
-            ui->actionPlayVolumeMute, &QAction::toggled);
+    connect(ui->mute, &QPushButton::clicked,
+            ui->actionPlayVolumeMute, &QAction::triggered);
 }
 
 void MainWindow::connectPlaylistWindowToActions() const
@@ -2029,7 +2039,7 @@ void MainWindow::setFavoriteTracks(QList<TrackInfo> files, QList<TrackInfo> stre
             a->setText(t.title);
             connect(a, &QAction::triggered,
                     a, [t, this]() {
-                emit this->recentOpened(t);
+                emit favoriteOpened(t);
             });
             addAction(a);
         }
@@ -2963,7 +2973,7 @@ void MainWindow::on_actionViewMusicMode_toggled(bool checked)
         }
         playlistWindow_->setVisible(checked);
         ui->actionViewHidePlaylist->setEnabled(!checked);
-        mpvObject_->setCachedMpvProperty("audio-display", checked ? "no" : "embedded-first");
+        mpvObject_->setCachedMpvOption("audio-display", checked ? "no" : "embedded-first");
         resizePlaylistToFit();
     }
 }
@@ -3347,6 +3357,11 @@ void MainWindow::on_actionFlipHorizontal_toggled(bool checked)
     emit videoFilter("hflip", "", checked);
 }
 
+void MainWindow::resetVideoRotation()
+{
+    on_actionResetRotate_triggered();
+}
+
 void MainWindow::on_actionResetRotate_triggered()
 {
     currentAngle = 0;
@@ -3613,7 +3628,7 @@ void MainWindow::on_actionPlayVolumeDown_triggered()
     volumeSlider_->setValue(newvol);
 }
 
-void MainWindow::on_actionPlayVolumeMute_toggled(bool checked)
+void MainWindow::on_actionPlayVolumeMute_triggered(bool checked)
 {
     setVolumeMuteState(checked, false);
 }

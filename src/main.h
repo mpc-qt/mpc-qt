@@ -82,6 +82,7 @@ private slots:
     void mainwindow_windowMaximized();
     void mainwindow_windowMoved();
     void mainwindow_recentOpened(const TrackInfo &track);
+    void mainwindow_favoriteOpened(const TrackInfo &track);
     void mainwindow_recentClear();
     void mainwindow_takeImage(Helpers::ScreenshotRender render);
     void mainwindow_takeImageAutomatically(Helpers::ScreenshotRender render);
@@ -145,6 +146,7 @@ private:
     QVariantMap settings;
     QVariantMap keyMap;
     QList<TrackInfo> recentFiles;
+    QUrl lastRecentDocument;
     QList<TrackInfo> favoriteFiles;
     QList<TrackInfo> favoriteStreams;
 

@@ -815,6 +815,8 @@ void Flow::setupManagerConnections()
     // manager -> settings
     connect(playbackManager, &PlaybackManager::videoFilter,
             settingsWindow, &SettingsWindow::setVideoFilter);
+    connect(playbackManager, &PlaybackManager::aboutToStartPlayingFile,
+            mainWindow, &MainWindow::resetVideoRotation);
 
     // goto -> manager
     connect(gotoWindow, &GoToWindow::goTo,
@@ -958,9 +960,9 @@ void Flow::setupMpvObjectConnections()
     connect(settingsWindow, &SettingsWindow::logoSource,
             mpvObject, &MpvObject::setLogoUrl);
     connect(settingsWindow, &SettingsWindow::option,
-            mpvObject, &MpvObject::setCachedMpvProperty);
+            mpvObject, &MpvObject::setCachedMpvOption);
     connect(settingsWindow, &SettingsWindow::optionUncached,
-            mpvObject, &MpvObject::setUncachedMpvProperty);
+            mpvObject, &MpvObject::setUncachedMpvOption);
     connect(settingsWindow, &SettingsWindow::audioFilters,
             mpvObject, &MpvObject::setAudioFilters);
     connect(settingsWindow, &SettingsWindow::videoFilters,
@@ -1033,6 +1035,8 @@ void Flow::setupFlowConnections()
             this, &Flow::loadPlaylistsBackup);
     connect(mainWindow, &MainWindow::recentOpened,
             this, &Flow::mainwindow_recentOpened);
+    connect(mainWindow, &MainWindow::favoriteOpened,
+            this, &Flow::mainwindow_favoriteOpened);
     connect(mainWindow, &MainWindow::recentClear,
             this, &Flow::mainwindow_recentClear);
     connect(mainWindow, &MainWindow::takeImage,
@@ -1580,6 +1584,17 @@ void Flow::mainwindow_recentOpened(const TrackInfo &track)
         playbackManager->openFile(track.url);
 }
 
+void Flow::mainwindow_favoriteOpened(const TrackInfo &track)
+{
+    mainwindow_recentOpened(track);
+
+    if (track.position > 0)
+        playbackManager->navigateToTime(track.position);
+    playbackManager->restoreVideoTrack(track.videoTrack);
+    playbackManager->restoreAudioTrack(track.audioTrack);
+    playbackManager->restoreSubtitleTrack(track.subtitleTrack);
+}
+
 void Flow::mainwindow_recentClear()
 {
     recentFiles.clear();
@@ -1953,6 +1968,13 @@ void Flow::updateRecents(QUrl url, QUuid listUuid, QUuid itemUuid, QString title
 
     // Notify (2022-03: the main window) that the recents have changed
     mainWindow->setRecentDocuments(recentFiles);
+
+    // Tell the OS too (the taskbar jump list on Windows).  We get here
+    // every time the position is saved, so only do it once per file.
+    if (url != lastRecentDocument) {
+        lastRecentDocument = url;
+        Platform::addRecentDocument(url);
+    }
 }
 
 void Flow::endProgram()

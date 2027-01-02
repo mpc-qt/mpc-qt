@@ -21,6 +21,7 @@ struct Chapter {
 
 class QLayout;
 class QMainWindow;
+class QOpenGLFunctions;
 class QThread;
 class QTimer;
 class MpvWidgetInterface;
@@ -111,8 +112,8 @@ public:
     QSize videoSize();
     bool clientDebuggingMessages();
 
-    void setCachedMpvProperty(const QString &property, const QVariant &value);
-    void setUncachedMpvProperty(const QString &property, const QVariant &value);
+    void setCachedMpvOption(const QString &option, const QVariant &value);
+    void setUncachedMpvOption(const QString &option, const QVariant &value);
     QVariant blockingMpvCommand(const QVariant &params);
     QVariant blockingSetMpvPropertyVariant(QString name, const QVariant &value);
     QVariant blockingSetMpvOptionVariant(QString name, const QVariant &value);
@@ -143,6 +144,7 @@ signals:
     void metaDataChanged(QVariantMap metadata);
     void chapterTitleChanged(QString title);
     void chaptersChanged(QVariantList chapters);
+    void selectedAudioTrackChanged(QString aid);
     void tracksChanged(QVariantList tracks);
     void videoSizeChanged(QSize size);
     void fpsChanged(double fps);
@@ -298,6 +300,7 @@ private:
     static constexpr char logModule[] = "glwidget";
     mpv_render_context *render = nullptr;
     LogoDrawer *logo = nullptr;
+    QOpenGLFunctions *glFunctions = nullptr;
     bool drawLogo = false;
     int glWidth = 0;
     int glHeight = 0;

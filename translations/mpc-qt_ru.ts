@@ -1984,6 +1984,10 @@ No action will be triggered.</source>
         <source>Res&amp;tore Playlist</source>
         <translation>Восстановить список восп&amp;роизведения</translation>
     </message>
+    <message>
+        <source>F</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>MouseState</name>
